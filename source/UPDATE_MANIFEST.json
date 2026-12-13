@@ -1,0 +1,1467 @@
+{
+  "version": "1.0.0",
+  "generated": "2026-12-13T13:53:06.770Z",
+  "fileCount": 292,
+  "files": {
+    "source/.agents-opencode-manifest.json": {
+      "hash": "f00c02247ea125ac052f79ca8b2ba54431c427a60f70986978b2b028bc86b67d",
+      "blobSha": "aeaa76804d959e001b80d1cac6ac49e458593013",
+      "size": 5351
+    },
+    "source/.opencode-agents-version": {
+      "hash": "e1d31f14bed34a1c7e6227931673f0bb4ec1e26ee4278d00dac169809c4d9539",
+      "blobSha": "f90b1afc082fd7893e2baff542cf85cfb803c551",
+      "size": 6
+    },
+    "source/agents/blogger.md": {
+      "hash": "4773258ffce73ede418de12d62d32a8f46eb29eb8f3641161995754e69b860d8",
+      "blobSha": "b011a7bb7250276405d1d7cd53dfcf2c1eb21499",
+      "size": 2757
+    },
+    "source/agents/brutal-critic.md": {
+      "hash": "cfb1badb0b1cec99ba7c316f28f6b9799662577110194f8729650769ba03f5e3",
+      "blobSha": "39afb592503e639f2fc2b001c5e35dbc8385c25f",
+      "size": 2540
+    },
+    "source/agents/codebase.md": {
+      "hash": "7ac9a4764a5efd8fa9710380afca03a1860fd929a2db1b7f93cc573718daef6f",
+      "blobSha": "f723d2ffa602fd459c7c70f72518a9ea48015275",
+      "size": 5473
+    },
+    "source/agents/docs.md": {
+      "hash": "e1aa12b33266b905cd5c18b4135b7b7a6b7f61fecd690f9d77b27b91b3473e4a",
+      "blobSha": "fa89b107ce174e93f42f62c66921c33b18f0d085",
+      "size": 3220
+    },
+    "source/agents/em-advisor.md": {
+      "hash": "3f0ef7acf8a4e3b98796262609135591c84b8623ca29eea5cce564d166bd4904",
+      "blobSha": "374b3908a7548c9ef533afbeb5e05f27a6f03f34",
+      "size": 8808
+    },
+    "source/agents/ivan.md": {
+      "hash": "40f7968b56ecb74efe2cee0c8668a1a9f9e331bb8dd2e89ab342957a786d1586",
+      "blobSha": "b009b84075aaca66796a25c938b5c09b65e690e8",
+      "size": 6004
+    },
+    "source/agents/jester.md": {
+      "hash": "c6a0182175f38858b37da11cedf5d283f9eceab69fb148856d44211c9bc3f1e6",
+      "blobSha": "f51898d563d6dfe834a30f5a12c15a3a48e354a1",
+      "size": 5637
+    },
+    "source/agents/legal-advisor.md": {
+      "hash": "2aba79ecd85335dd60831bb5aabe7ce2bdf2fb014829e470c7c0421ce89af037",
+      "blobSha": "48973e90f991fa6f10f17efbab6d7f69a2629076",
+      "size": 7039
+    },
+    "source/agents/orchestrator.md": {
+      "hash": "64ec9285f9bab891061aee28fd92c3bdfb641f3e6e496ccb33287d2c296eac42",
+      "blobSha": "b921821d1eaf0e7605332e0de5d5b37fb66864d2",
+      "size": 7296
+    },
+    "source/agents/oscar.md": {
+      "hash": "a956aa6fd045839bd52b7b493ea83a509ce9bad6c4743dd0271ad28d62378915",
+      "blobSha": "35b7b9bdc58f72c817b839e2a4f849a012af40c6",
+      "size": 8325
+    },
+    "source/agents/planner.md": {
+      "hash": "2b9dcf2e22f542bc6a382266cc6a21e51523262f3234e1981386a7682b03d88f",
+      "blobSha": "ee7b7d4f66f5e7ec21edb1de3994565d4b031a6c",
+      "size": 5303
+    },
+    "source/agents/review.md": {
+      "hash": "bfa0490b9039cd7a7cd6c94edcb8d8c8b8cc5106461fc5073f96a934ec344c83",
+      "blobSha": "4c480bd427ef600854b3df4391c84f83d7fd60ac",
+      "size": 4596
+    },
+    "source/agents/scout.md": {
+      "hash": "d1efd1adb0c097fdb280a83c40f24b3f0873f7c77e72c1e551216992966898d8",
+      "blobSha": "0b732cb1d7145f88320c486193e472c2dd6727f6",
+      "size": 5876
+    },
+    "source/commands/1-on-1-prep.md": {
+      "hash": "351752dbeb1ff71640af7dc0cf8ca253579f943fe69cbc4487c73f7123423fdc",
+      "blobSha": "c8a9066cbaea199c1c14356edce177125f51433d",
+      "size": 321
+    },
+    "source/commands/api-docs.md": {
+      "hash": "629f87372b340ca547b2e32d091f53d6c8b4e4714a067fb2b8d34e4f5dc20a29",
+      "blobSha": "f326d6e8371a49921f20c30ec50d38d79445a128",
+      "size": 293
+    },
+    "source/commands/architecture-decision.md": {
+      "hash": "f9175c2d2e9c2c3088aabbd7107844af12e1e012ac7d66f2b9ccedd0acc7efb8",
+      "blobSha": "ea5fe49651ec6c51741f73550cc24c95eb7b5666",
+      "size": 337
+    },
+    "source/commands/architecture-review.md": {
+      "hash": "59db553338df8289104f6949197b73c9fb21ede226ba4bce77712546838e0a74",
+      "blobSha": "4fd730f4182fd9532d6c844702cb20ddfc25da53",
+      "size": 1210
+    },
+    "source/commands/blog-post.md": {
+      "hash": "f6058c5b49b66fc2cac44e33d0c4b09b1a835d439ebf5424f636aaa53b18418b",
+      "blobSha": "1c4c69d1970a3f63bb07b6bddb64aee60c069b65",
+      "size": 808
+    },
+    "source/commands/checkpoint.md": {
+      "hash": "03cf0fa9d400565cd187c2d153a9aeb2c8b85f1d475d1f652c46cc90579594c6",
+      "blobSha": "194f61f20434170ee450adb4b7b63b3e91ae4d34",
+      "size": 1164
+    },
+    "source/commands/code-review.md": {
+      "hash": "dc1f8c91de94cf9ba129248e88620f01fdccb8b245af3690f0a40c4384b05424",
+      "blobSha": "a71e8218bbd7e8d96ecc030d51e55e903cf7e6ed",
+      "size": 322
+    },
+    "source/commands/content-review.md": {
+      "hash": "8549d4e80d23a36bc6fa3aa74d0a52e81e26f4b0bf71b3115c7ec5e6361539cc",
+      "blobSha": "62a5bbfdfdb24c479909b3b4e718c8712d99b276",
+      "size": 973
+    },
+    "source/commands/create-readme.md": {
+      "hash": "918df0f5ce9500c6aa138e576c63248a0bb9a725a74847098dce3cc94f5405ac",
+      "blobSha": "245d182f23d4a1bb176fb3d45f74f05be916b9d4",
+      "size": 263
+    },
+    "source/commands/execution-loop.md": {
+      "hash": "0b1bc87892faa5dc3dc57f71bca4e849dcbff4bd595adf2659d4dba03a34a4c0",
+      "blobSha": "979f83d4c4dc926261f8a97adfb6138e91120a40",
+      "size": 851
+    },
+    "source/commands/generate-tests.md": {
+      "hash": "67b5999ee78c65a2dfa2cd402b2ba3a575ebfb91893a762170cfb2ad361fbaad",
+      "blobSha": "4c22a4c443fb9432de203f4a9d232f75657800e2",
+      "size": 281
+    },
+    "source/commands/legal-review.md": {
+      "hash": "b83e85dad4a62d02ec8fda2659f3dac049feda6bf83ed141fe1681f7d6045013",
+      "blobSha": "b50693b694deed45961ec97d15591131723d36f2",
+      "size": 669
+    },
+    "source/commands/plan-project.md": {
+      "hash": "b2da73b3428a0494b2bf21bdf7d7b0f978f4de8353daa51babbb986f0d03ea77",
+      "blobSha": "adaa9457ee1f4d9d98815ae7b5548bb66184af29",
+      "size": 1092
+    },
+    "source/commands/proxy-bridge.md": {
+      "hash": "dba290e7fb3d2567e0ad018181d717367245d534cf2376433e465d53aca67519",
+      "blobSha": "e9f16569ad7cb6b0adaa09f44e3f416943a27d10",
+      "size": 3179
+    },
+    "source/commands/README.md": {
+      "hash": "00fda18087e672d6ca1c5709f1a48f11c3338c5eda0228c66c8a49219980850a",
+      "blobSha": "cf4ef01a25315848f835b4f2792a8ac7a85311f3",
+      "size": 3934
+    },
+    "source/commands/refactor-plan.md": {
+      "hash": "4c84bdf624cac979960300aea846b3ad86ed1860fcf37d03966799eb8be87024",
+      "blobSha": "13f38f2d5e5c33b795dacedf4e6eda90e4d76a45",
+      "size": 318
+    },
+    "source/commands/security-audit.md": {
+      "hash": "acd17a8ec66e78c8c1dfb66e7f2a0cf32e294e57347ef4e9f5d8a12709c54232",
+      "blobSha": "cb34752234874fd1c00c9a03b89c38196787a103",
+      "size": 322
+    },
+    "source/commands/stop-loop.md": {
+      "hash": "8039d0ab2059e21ee56cf88c8ed351c79ac401ecc6c42fc7f49fa9268f0012fd",
+      "blobSha": "0bcc35a67a50be43ae03c2f98860cac8060f729b",
+      "size": 361
+    },
+    "source/commands/update.md": {
+      "hash": "fd8dabaa23da7d1cc1fe362a1c123bef460dba08ac8d331fcbdfd0b37fb26174",
+      "blobSha": "57543e3ad4b2cf2af24fa0b58b7b59ccad9208ff",
+      "size": 1924
+    },
+    "source/configs/rate-limit-fallback.json": {
+      "hash": "52f62c11af84e6a1aa8ffacd973dbe9685a98cbd7c873be28f0e3c572c32e69b",
+      "blobSha": "ca91618518b8264be13ee21d76a90d629d72ce00",
+      "size": 841
+    },
+    "source/instructions/blogger-reference.instructions.md": {
+      "hash": "a098f78131d191aac9f787c2a9f60a1742bc0833d2c3a80565e4afb55b5321c3",
+      "blobSha": "a4dc7283ae5c65f940fb0be398523e23257822d4",
+      "size": 2986
+    },
+    "source/instructions/blogger.instructions.md": {
+      "hash": "e14df68d35989771f37fdbf58d5117a8819b9fdf7022dfa95750dddc5f2659bb",
+      "blobSha": "3bd0252aa4116d1976e01a1169ce88dc2080591c",
+      "size": 3673
+    },
+    "source/instructions/brutal-critic-reference.instructions.md": {
+      "hash": "68069b2887d507d53d540bbcf7bc9511639abb60cad83331b09d3682da7f936f",
+      "blobSha": "58fa7a55e8b0a39c939d4b7a105c419995672860",
+      "size": 2335
+    },
+    "source/instructions/brutal-critic.instructions.md": {
+      "hash": "d7fa1f186fb5377575eb64d3d372eb7f6a8160fb1a0f0d45023779e4a3707182",
+      "blobSha": "df4b3e1cbba4bf96dbae7a505632a90e2e8ac7f4",
+      "size": 4615
+    },
+    "source/instructions/ci-cd-hygiene.instructions.md": {
+      "hash": "905c270ff04035e57a77cb385a68d3d1d7a6090e0b93dc7e96921803356a0f05",
+      "blobSha": "20ef6c33fdeb4e3727f082b221bcca26f223d2c2",
+      "size": 1469
+    },
+    "source/instructions/dotnet-clean-architecture-reference.instructions.md": {
+      "hash": "e5aa77d3478c04e03762d84f93e26a3e58923094c986ec71aa2fc5e3cf0e4167",
+      "blobSha": "e4e5e2d873a329338d2aabcc45736500622b7fcd",
+      "size": 3860
+    },
+    "source/instructions/dotnet-clean-architecture.instructions.md": {
+      "hash": "e5d74edab4d8b827ed1a495dab33b24521b6694481bfa9da9b533b7255a41852",
+      "blobSha": "c5de49924433b9503d25c88ab84360e204318944",
+      "size": 1265
+    },
+    "source/instructions/flutter.instructions.md": {
+      "hash": "6a8dec012b3354e440e73dac71d083cc32c4aad498400323cc340c8f5045d459",
+      "blobSha": "4b427617c39422465bb28351f5959e9be18fe007",
+      "size": 1002
+    },
+    "source/instructions/github-auth.instructions.md": {
+      "hash": "2c95b2acfba99760546bc64c42935524f491db7500438db6e58c5dfd6101b2e2",
+      "blobSha": "301b2126eda2f9a5e2270bcccb94c0ac04208d66",
+      "size": 1262
+    },
+    "source/instructions/go.instructions.md": {
+      "hash": "10bb591dfbeda23299c265b622393c8a2c914d065b8200ee56bfa79d243bfc72",
+      "blobSha": "60b982443c77d3ce174c6351e257baca2156922b",
+      "size": 1217
+    },
+    "source/instructions/java-spring-boot-reference.instructions.md": {
+      "hash": "a527885cc446a2e23ca45faf00ffc6a031daf53f52d7586ef957c9d6c72e9be2",
+      "blobSha": "00471df644d556011525c6e2667dfb6307712c04",
+      "size": 5129
+    },
+    "source/instructions/java-spring-boot.instructions.md": {
+      "hash": "3539049cf1df06a40132c5dde07ce64719419eccf3e07d644521292808801ce5",
+      "blobSha": "33c38700d4f441e9e9fc119a335f31a83a206408",
+      "size": 1287
+    },
+    "source/instructions/legal-advisor.instructions.md": {
+      "hash": "69c1f1c7122229d93c9111fc2e9554cb7fe2c39f37933795f9eed862d2e96c88",
+      "blobSha": "0aac9d41669ba43bc4efc9ff40d1b3e6008c67b6",
+      "size": 4453
+    },
+    "source/instructions/loop-execution.instructions.md": {
+      "hash": "88b40712ab7a02ba6061f55cf1f2c104acc2ce792b87b934bf85743642633ad3",
+      "blobSha": "f9e021dce1c838abe68ffd5a0f6b8b016515943e",
+      "size": 1959
+    },
+    "source/instructions/node-express.instructions.md": {
+      "hash": "64165ea332a7ede7fe54ab7fc9a3aa906d510246f04d460b00d26296d338d70f",
+      "blobSha": "48028791e7d6afd2b8417132b6f8b32ba85c48db",
+      "size": 1223
+    },
+    "source/instructions/orchestrator-reference.instructions.md": {
+      "hash": "0e6068d4dd7b2c4a6d2b50e84e70e6c0236e78f1b131b7662ed293bf2182c822",
+      "blobSha": "524a0c54b3f23ed03447537175b4f84d1dca441c",
+      "size": 6723
+    },
+    "source/instructions/python-best-practices.instructions.md": {
+      "hash": "dd579dc73797d103fda27c65958661b08bd03e537ca25cbf40baa018749bd453",
+      "blobSha": "ed4c805472f85b2748b2ba2e4b25a919f7722b10",
+      "size": 1029
+    },
+    "source/instructions/react-next.instructions.md": {
+      "hash": "cf01ea229955eeee47535c26a4aeeccb1c7be19aabff7177bd1786ba3e9f23d1",
+      "blobSha": "061d221025c95878c1325ee49aa831ea58acbaa8",
+      "size": 1260
+    },
+    "source/instructions/ruby-on-rails.instructions.md": {
+      "hash": "11318681eb150cd390f76b54b9a503bb3743a1ac853d430735708150b3729878",
+      "blobSha": "e7f3715817fbbe71a190adb0bc461d1275076054",
+      "size": 1013
+    },
+    "source/instructions/rust.instructions.md": {
+      "hash": "24f9753ff5bbab1206a183c2c42ac59da747f65c59926d45ca03c3a5dde01ed4",
+      "blobSha": "4ae3e3970f52fc1b0c848e36d5e4cd23bdd8681a",
+      "size": 979
+    },
+    "source/instructions/sequential-thinking.instructions.md": {
+      "hash": "8f1315eac2dabdc8dc573cb5f3a0a3a8b6b505effaeeb798df2b49ee4c541822",
+      "blobSha": "5f1253be2938ab6758e897af6d81ac57e118adeb",
+      "size": 1961
+    },
+    "source/instructions/sql-migrations.instructions.md": {
+      "hash": "e68750754e4e4db1e2941aea8fb978a59c371ce1f2497e23e83b0100dcfa6179",
+      "blobSha": "434702a0d5c7dbb81baa40880da0dafb43f8de04",
+      "size": 1586
+    },
+    "source/instructions/typescript-strict.instructions.md": {
+      "hash": "147d46cf8b90f18a727397b8266684864fc83e2467df40ed6eca3e96bbb94efc",
+      "blobSha": "fc100420be9f46b806645ec2eea5e3d622129dad",
+      "size": 1015
+    },
+    "source/instructions/ux-responsive.instructions.md": {
+      "hash": "d039ce6ff8b3c1c440e1423756eae94f22ae8b04fe1552a9b3ff3eb7485e21a0",
+      "blobSha": "5a2f7614067879da379231426b9d3a48dadf2b22",
+      "size": 1943
+    },
+    "source/opencode.jsonc": {
+      "hash": "71c2e520fe209b1673bb951db301dd7c860d7b43e0df6402731481358526ae53",
+      "blobSha": "fd1a5e3704a6e34ad9a97e26a01d085f9b15053e",
+      "size": 3249
+    },
+    "source/plugins/anti-killswitch.ts": {
+      "hash": "23e4b9e599d67c1adfc71ca4ff7ead5fd1158342bd2b10dac96b006b14e1a20b",
+      "blobSha": "12572cebabdcb48eb8c25d2ccf01b5c6cb4b2bc2",
+      "size": 1911
+    },
+    "source/rules.md": {
+      "hash": "d2e8101b420827e3d1e5df4feb3023f1f9b4cff0dd4086d6aa7f560ed15218d7",
+      "blobSha": "e1687eaee6949e0913b41377bcecc4e0ba08bb94",
+      "size": 1445
+    },
+    "source/skills/5whys/SKILL.md": {
+      "hash": "96cb8b52ddfa4d90884746212f8e14e1902d609054ea926de2ad55384e59e666",
+      "blobSha": "dd430a0fc7c743eca15830bd07112f6e80e3ee12",
+      "size": 3373
+    },
+    "source/skills/adr/SKILL.md": {
+      "hash": "78ab747a5f083ada0e00627cb38f14ed01f06099da2c0273e5480fc8da98f0e5",
+      "blobSha": "d5c2cb0890231bea9c981651fcb61f244661a9c6",
+      "size": 4192
+    },
+    "source/skills/agent-diagnostics/SKILL.md": {
+      "hash": "04c28d9701b7f520e2d83b9ce053bb42524d623b6870fc82d348f5abce48c547",
+      "blobSha": "9c0d65faf6a87beeddf2b01e8bfdd94733118fcf",
+      "size": 1175
+    },
+    "source/skills/agent-tuning/SKILL.md": {
+      "hash": "0e54677bd67189994a28d80b522a09282c9d12255faef2d0e82048c87f65dca0",
+      "blobSha": "7c59061bc7d7f8965b4e1bd451eb07055d75975f",
+      "size": 4004
+    },
+    "source/skills/agents-md/agents/openai.yaml": {
+      "hash": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "blobSha": "5b1f887a9138416870f64ba2fe21602e4a59cfa7",
+      "size": 43
+    },
+    "source/skills/agents-md/assets/agents-md-template.md": {
+      "hash": "58cee8e74b5dde50f8c0594383f344b06f94346e6aa77e7c6fde96ff18c2eebf",
+      "blobSha": "70241ec87b72ed96a64bfa26708627c5e22648af",
+      "size": 20759
+    },
+    "source/skills/agents-md/assets/claude-md-template.md": {
+      "hash": "a3b096c8f22a71928c9385576111fced25a3bb764d37cedc9c47574ef93468c3",
+      "blobSha": "0fd0b32ec761e8e6f35d92bfae4116588c2b18ae",
+      "size": 181
+    },
+    "source/skills/agents-md/evals/baseline.md": {
+      "hash": "164ff2aec1617509623085e5f15e4518ebbbbf4c93b4a102a7bc02a41e397b8c",
+      "blobSha": "ccd00cd0a5bf687aef01f30f4a84f2d3cb7715f2",
+      "size": 1464
+    },
+    "source/skills/agents-md/evals/evals.json": {
+      "hash": "91016edde94439138a1212ef5c3c030955f1a783d238b595fbd5ea10b1481817",
+      "blobSha": "58a4ce3c23db3acf7f3e3247dfb68c8d3d4d1cb8",
+      "size": 3619
+    },
+    "source/skills/agents-md/evals/final.md": {
+      "hash": "db05e625a123287d4abf2658d520b7c611ceaacb4806aa26c2d55d7b0d455503",
+      "blobSha": "82ebb8be7bd00250df31ee312af082ee79546f3b",
+      "size": 2734
+    },
+    "source/skills/agents-md/evals/README.md": {
+      "hash": "58a0275402288c9a6dda4e0798767d464839e2fee0375bfb3abfe4e87238201d",
+      "blobSha": "e4992b9ab32a3ae636e5cdad8556cf585ad51627",
+      "size": 1636
+    },
+    "source/skills/agents-md/evals/rubric.md": {
+      "hash": "63b8d8ef75474c30c1f1f16d53bfd7bb993c807e21a02b5fdaa347ab81c18356",
+      "blobSha": "142c58e29106d36eb157d8461773a1f2590ddcc7",
+      "size": 1842
+    },
+    "source/skills/agents-md/evals/test-cases.md": {
+      "hash": "c60255332b9e339e861075105521a74f60c4468dfc535cb47be8186ffdd44997",
+      "blobSha": "666ccbc5c31c2f87e82aba3a802fdd8c7733d8f6",
+      "size": 2183
+    },
+    "source/skills/agents-md/references/antigravity-tools.md": {
+      "hash": "52f158119484d4fc10a5917be85c53e6a3325134abe1d481b93d3b400abe903c",
+      "blobSha": "6c980e61d0d10639064225e7ec8dfe8877bcb338",
+      "size": 4054
+    },
+    "source/skills/agents-md/references/claude-tools.md": {
+      "hash": "3e8121943be89c540156ab30f3b67b2f14ae4b3ad042beb1b6b03cb1c9da814e",
+      "blobSha": "1b33e83dfbfebbe6563db39194f0d463ae129758",
+      "size": 5632
+    },
+    "source/skills/agents-md/references/codex-tools.md": {
+      "hash": "c7fca22459ffb2ebb76889f64dcdbaf54de70468981c9375300f3578f00a2993",
+      "blobSha": "abd9c8fdb9f106be078c3dd7d1f848ae74c8fa97",
+      "size": 3279
+    },
+    "source/skills/agents-md/references/copilot-tools.md": {
+      "hash": "002b2720a83fc4768bceb9e1cf724ce5c29c730b6003295cd737408a6e63dbce",
+      "blobSha": "65910347ffb720ec27c2c7517e76d7556264de23",
+      "size": 3624
+    },
+    "source/skills/agents-md/references/cursor-tools.md": {
+      "hash": "c8925f82726e974ea79b387ee465c1985fbfadb40b64d096e18ec14e9d63f01e",
+      "blobSha": "fae840e1a558ceaa0e91ca6cf602b69d72f905be",
+      "size": 5749
+    },
+    "source/skills/agents-md/references/memory-global-defaults.md": {
+      "hash": "f289bfe92632d20f6974abb0ca67ed69a2ef53c38b68614c8cc8208f74b9588e",
+      "blobSha": "0a33c960d5fe170c062ab3a6e74d091bf29bce01",
+      "size": 3755
+    },
+    "source/skills/agents-md/references/opencode-tools.md": {
+      "hash": "94733cb37d14168c72456afb985c44bd3d4a6e55a43260e1728bcb6482b85bd0",
+      "blobSha": "3557dd1591cca8aed388979197658d0641e779af",
+      "size": 3939
+    },
+    "source/skills/agents-md/references/skills-manifest.md": {
+      "hash": "2628b96e4e9b1d0b932c1c15fe42ea0a3ddb12be4268a5b695ba8f3ae7f97b9d",
+      "blobSha": "2935e745b523e2f391f63388a2629b87fb899ff4",
+      "size": 6865
+    },
+    "source/skills/agents-md/references/stack-detection.md": {
+      "hash": "344cf76172da80dec48b5d02134565b076336105be99539efd56788194cbbc35",
+      "blobSha": "9c1f85aba126013f46ef52a37e7be40fd0c1a332",
+      "size": 1461
+    },
+    "source/skills/agents-md/references/tool-calling.md": {
+      "hash": "54816d368dd1ece795b64eb8a6eb6e86a0a99092c5ff4d7c5ed9e89d74d3e71f",
+      "blobSha": "67af9fc9a08ad932c132ddb727150166e4bcebc3",
+      "size": 9555
+    },
+    "source/skills/agents-md/SKILL.md": {
+      "hash": "22f3589f8b6906fc8f28fb2b19bbef5396048b77f1c10e2d3f82db542625d64f",
+      "blobSha": "f7f9094638eb84137a9ec5f707c61552cb28bcc6",
+      "size": 8244
+    },
+    "source/skills/api-documentation/SKILL.md": {
+      "hash": "4ed310cb4d3d5c7fa3e02bc7565c84e867b2535ab5b6e14a5f6b60ecdc08b0bc",
+      "blobSha": "2bef1fa8227e349c9802a3fb75246278ab26040b",
+      "size": 4280
+    },
+    "source/skills/blogger/references/career-content.md": {
+      "hash": "4cb89e2f02b0ef8a11eb5e9c4a16bd4bdc5e4a9fb5635cf2fc3ff12d26104ba0",
+      "blobSha": "5c96076bc05c5102756c643bf6dc75c544906fad",
+      "size": 9393
+    },
+    "source/skills/blogger/references/career-examples/examples.md": {
+      "hash": "d38615439bc507b76f40fc93ae702fae17911bc40d35090cdc945139ae4bbf43",
+      "blobSha": "f69521c52043a78ff64a620e44dd5e0f56173c43",
+      "size": 6604
+    },
+    "source/skills/blogger/SKILL.md": {
+      "hash": "dc4904a8654ca2209be51db32d86375ed61f6e75250a4a22db2c52957f57562b",
+      "blobSha": "8a8f71c4edd69531128786569639bfb90eddcfc9",
+      "size": 2801
+    },
+    "source/skills/brainstorming/SKILL.md": {
+      "hash": "a6aaca662ac0c589a8201bd6421038d2086a5ecd7b844c1969f596b057f91ae2",
+      "blobSha": "2d413415b972abc82cc947c2117af1babc1a29f4",
+      "size": 5201
+    },
+    "source/skills/break-edit-loop/SKILL.md": {
+      "hash": "4fb8dca8f6718fbd43acee051d5c68761d4153cd42e90e92b047564d4d8d3eed",
+      "blobSha": "00ee2d50fd1dc77645b8ecdce465f5ae9191b9c2",
+      "size": 1246
+    },
+    "source/skills/brutal-critic/SKILL.md": {
+      "hash": "7facc59cdacc37c282416167afc37182aee8bd503d81625830a7768c239606b4",
+      "blobSha": "424beb77aa25b8b3ece7b6d0e4596e4ac9baefeb",
+      "size": 2179
+    },
+    "source/skills/claude-batch/SKILL.md": {
+      "hash": "b7c4d65629f195651d983a346436fcbc96fc94ab4b617df52be4dccea77b4b0b",
+      "blobSha": "901e597406f935b0ec8890df26d7db911e62bd26",
+      "size": 1756
+    },
+    "source/skills/claude-code-review/SKILL.md": {
+      "hash": "5cf7f482fe9ca871f1e37fd0088af4e60b1c900ec51dc24b6fe11a95c143035b",
+      "blobSha": "d85b3848f54ab9910892229459f0e721d648048a",
+      "size": 1972
+    },
+    "source/skills/claude-commit/SKILL.md": {
+      "hash": "e043099325eb83ee32c7b71bfe22aaaeddc07b7de0d3b79edb27e840955c0ec6",
+      "blobSha": "8ad14b474b72beecce740bdf9240bff62c65c03c",
+      "size": 1580
+    },
+    "source/skills/claude-debug/SKILL.md": {
+      "hash": "222174554ba87a61b6c2d60a840dffdc23b8696d2fcae4036b86ed5b6120e2a7",
+      "blobSha": "649018b679e73d1ad0109eaa56887b147015bc81",
+      "size": 1991
+    },
+    "source/skills/claude-loop/SKILL.md": {
+      "hash": "f65e05703a8c60fd2a0ba80030c8173029f4d2373d3c29b4c9020ccd89a3e94e",
+      "blobSha": "a3137f9c97c43e0355d4e3df10ca6cb140f06b8f",
+      "size": 1718
+    },
+    "source/skills/claude-simplify/SKILL.md": {
+      "hash": "18dd194b8cac63ad899f84ec0e8e30fe02c827028c2851798ce5afa3002a564b",
+      "blobSha": "0b7be611c14d83e8dc3d63c2a42a2f71d9db4f84",
+      "size": 1541
+    },
+    "source/skills/code-change-impact/references/recipes.md": {
+      "hash": "12118e805b826da63ec7c0587af8a9d8b1deb59a73f23e67f4413c4dd2e9c3f9",
+      "blobSha": "903d80d78aa2c62c152c8414a5e5f8902c2d9b3e",
+      "size": 3090
+    },
+    "source/skills/code-change-impact/SKILL.md": {
+      "hash": "84679f0d8b783f926d2595d3568ed0abd04591d0f46eda0b0c82a68ff8f20e71",
+      "blobSha": "f6b365fdc3617da40b769e84e2c4fb0ab62ff8ab",
+      "size": 7584
+    },
+    "source/skills/commit-push-pr/agents/openai.yaml": {
+      "hash": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "blobSha": "5b1f887a9138416870f64ba2fe21602e4a59cfa7",
+      "size": 43
+    },
+    "source/skills/commit-push-pr/evals/baseline.md": {
+      "hash": "8dcc920d994dace868044d96e182fb012c259862f7cb3b55577af24dc23614fa",
+      "blobSha": "8bb85b8973a6cdbd7f56f1ed633a6ec7791d9083",
+      "size": 898
+    },
+    "source/skills/commit-push-pr/evals/evals.json": {
+      "hash": "754c562fdd0287e301fbbbfd046bef48adbff6791be62d7ea83c3afe1faa061b",
+      "blobSha": "99a625ae54eb95afb41e83e3abf33bc87a48228d",
+      "size": 3290
+    },
+    "source/skills/commit-push-pr/evals/final.md": {
+      "hash": "7528431b9cfe283bda1206e31a5ed9115a2ef5158e93a4096a79e4c38ead4e97",
+      "blobSha": "a781cf5f34422871931057d536993bfee500883f",
+      "size": 2020
+    },
+    "source/skills/commit-push-pr/evals/README.md": {
+      "hash": "4a7f2322c16c6c04840c33b86708ef0e0c834f74cb1bb64ec7ea4cfd7d100616",
+      "blobSha": "12617e6083c47cc2493674cd776febf4e2ac9717",
+      "size": 1646
+    },
+    "source/skills/commit-push-pr/evals/rubric.md": {
+      "hash": "172895ff5224a2019c71b6d07ce998b4e0277221d30ae1d9fb529c9b6ecbbe7d",
+      "blobSha": "8ba63e185a3c895220c3ddafb1c93b844d6d1fe6",
+      "size": 1857
+    },
+    "source/skills/commit-push-pr/evals/test-cases.md": {
+      "hash": "2db644f75f8d56475af9056eb3f155353e4656ee475d7afead90d473a8925a3f",
+      "blobSha": "6e61be511b2f3d8b78b51c11d61b9df8fec21e1a",
+      "size": 1838
+    },
+    "source/skills/commit-push-pr/references/ship-policy.md": {
+      "hash": "d2f2b64da409bcb40d1dc8f1cfcbe1da158cc2f14291d752a9ff0e442d619a96",
+      "blobSha": "a10a1d3faf790cc131a4ac565352a68612c64aa1",
+      "size": 9477
+    },
+    "source/skills/commit-push-pr/SKILL.md": {
+      "hash": "d539ed6b339e46202b90ca5d3e4570572b28685aba1e2cae4d1bf60e8ade7732",
+      "blobSha": "ba0e769dccaa62995d3f4c7ddcaf60bd2716607d",
+      "size": 7465
+    },
+    "source/skills/cto-advisor/SKILL.md": {
+      "hash": "2ef671dbcabd2120605a74bb9bb2a2624d3f0d622525c1e41fb6e9ad0ef107f6",
+      "blobSha": "013a99c3e449b026bdf6f1c3c5018b6abdd69210",
+      "size": 8705
+    },
+    "source/skills/cynefin/SKILL.md": {
+      "hash": "547562f040dc19f5666ad522302e9de9eb3470d6be1bac44ffc1a478059e9fa1",
+      "blobSha": "921b0acc29b36d088c32476a37e0e49939385d46",
+      "size": 2695
+    },
+    "source/skills/deep-research/SKILL.md": {
+      "hash": "2721a3812e77b4e7c9798f44022de3cb7fb8b8ee75bc29029121f77649e72452",
+      "blobSha": "c3079a945fc43918fb5e8ce5974105ac0f33e3c7",
+      "size": 3374
+    },
+    "source/skills/devsecops-free-auth/SKILL.md": {
+      "hash": "3fb66130e607f63260939d5d4df4854d071fdd57f899d0735d34127e482dfae2",
+      "blobSha": "715b53ecd39267d91a7dee33701a1f40fd58b66d",
+      "size": 3440
+    },
+    "source/skills/devsecops-free-cicd/SKILL.md": {
+      "hash": "cf5593ef124d0a8badbff8c95008a4d4a2b2474eb4bb391158dfe6c40acd0068",
+      "blobSha": "dbc5cf08af0a62631d5048ee961083d76ca3e0d6",
+      "size": 3165
+    },
+    "source/skills/devsecops-free-cloud/SKILL.md": {
+      "hash": "db92145ff135f209a04041b648ca1b51810adec810d5fdf3088596732ad60367",
+      "blobSha": "b37bd7d03b943990ceea1b914a6f622d7dccacab",
+      "size": 2879
+    },
+    "source/skills/devsecops-free-discovery/SKILL.md": {
+      "hash": "3bdbc949f8a776dd22b22ba5c33816ca78d4100d5acfa3c87f8cfd376d703406",
+      "blobSha": "761944c3e7aa51f04f56d8184bf1924b6690fe3f",
+      "size": 2450
+    },
+    "source/skills/devsecops-free-dns/SKILL.md": {
+      "hash": "cd44300f6d2e4c9f964b367eacb0a983d397a4ec0489fec8b4eabe92adcce1f3",
+      "blobSha": "146929ea6339baaf7129d0aecb32b0077b76ddc5",
+      "size": 2907
+    },
+    "source/skills/devsecops-free-monitoring/SKILL.md": {
+      "hash": "651f9d7c7f9f0d75f0c71d60c67c22f885d7f8686c99e2421193da22014be821",
+      "blobSha": "f8e5a1b96b9c289b1f68171c1e21fde89a5100c8",
+      "size": 3447
+    },
+    "source/skills/devsecops-free-security/SKILL.md": {
+      "hash": "d5366b8eedf1d5743376f55cef61fd80a72e28ff6c47347fde98294e82291d8c",
+      "blobSha": "20004d894f3ab4f3849ec39f080902847a50e0bf",
+      "size": 4052
+    },
+    "source/skills/devsecops-free-storage/SKILL.md": {
+      "hash": "329cdcf3ec54f65c651f5925c03bbcfacbe382ec1f4e68d6c56726cf161b680a",
+      "blobSha": "1e72754ffaf55f80d8f25121b33d3b1cbcf863e9",
+      "size": 3467
+    },
+    "source/skills/dispatching-parallel-agents/SKILL.md": {
+      "hash": "fb767d51bd472bf9f05f0cd83d780df0f0435af8a4280b6b131c896fba24f54c",
+      "blobSha": "88ec228a76e90ae5d2cefd7e4cb1e3beb5fd5305",
+      "size": 6073
+    },
+    "source/skills/docs-validation/SKILL.md": {
+      "hash": "70cf755a154ba2e636149867141f29a47364dec12bc74307278d89b1fd1f41bf",
+      "blobSha": "0050cff16b183f033c9669ac73d618ba34c32553",
+      "size": 974
+    },
+    "source/skills/docx/SKILL.md": {
+      "hash": "a77addb5e9b40b260b87440cf784dca1e28f120c555cdd8096fbe0e28600b192",
+      "blobSha": "2cbd05ca70c0f5debbe3a5364eb989a28e9197ee",
+      "size": 9827
+    },
+    "source/skills/dotnet/SKILL.md": {
+      "hash": "bd5ad635a4cd907ac4baf5dbcea62843c867c2907e75a3964965939d5294c126",
+      "blobSha": "d17760c6b357669e7a32a71a8dd4151c7905d7ac",
+      "size": 1713
+    },
+    "source/skills/emergency-confusion-reset/SKILL.md": {
+      "hash": "9fa3210a4334f8345278013fbb0e9a0d373e912b0951aea3cb2eff4e686e74ce",
+      "blobSha": "9b0a91179f39557e87238ea2c86a1ef008dd999a",
+      "size": 1481
+    },
+    "source/skills/feature-discovery/evals/baseline.md": {
+      "hash": "36b0c4815026a46a34911bd11faba8483e1ad79003cf97f7591213bbde290030",
+      "blobSha": "31b952b3522e5fe2e26147839ca62b6fbd5b9406",
+      "size": 1136
+    },
+    "source/skills/feature-discovery/evals/evals.json": {
+      "hash": "eeb298c40380e62f0f53c022a7b1fc371148b4b16a4afe4bcb181a22e12d6883",
+      "blobSha": "177f857fa2d7714e22eec32aeb947b6354b47316",
+      "size": 4002
+    },
+    "source/skills/feature-discovery/evals/final.md": {
+      "hash": "c1e5f45160c8a5704103cbedcc53192454d8126be0a20c8888c07830e76c34e3",
+      "blobSha": "27cd7736916ac67d690aeea4e90a4608dab14a74",
+      "size": 3437
+    },
+    "source/skills/feature-discovery/evals/README.md": {
+      "hash": "f914c7c0a5360beda10401bb9883652198fff2d66d1e51ab90794ff28e1ccf1e",
+      "blobSha": "36d71754c5c5ae757cb8ff2ff3bce9c1333b6d7a",
+      "size": 1652
+    },
+    "source/skills/feature-discovery/evals/rubric.md": {
+      "hash": "557fd86a5d0272076248b9936699e3439dabc4a5fac5df12a9fd14d327a44d47",
+      "blobSha": "15e7ed58bb4605af1c3f758360cedd2d950e7c5c",
+      "size": 1866
+    },
+    "source/skills/feature-discovery/evals/test-cases.md": {
+      "hash": "b97c0df868039a8618b712985709ad5bd3120221c2845de1e24684ba50fbc675",
+      "blobSha": "81bcca8f592bc68b0f721b46b67d909ec89e668c",
+      "size": 2445
+    },
+    "source/skills/feature-discovery/references/context-terms.md": {
+      "hash": "af04cdc5b9e9d2d0bacb487fbb9ecb8c162042865a0bc745cab2ad273bd542fd",
+      "blobSha": "a28f0602f2265d982681c57b7bdb293bb9dc587f",
+      "size": 2204
+    },
+    "source/skills/feature-discovery/SKILL.md": {
+      "hash": "7bc9bf4f22b2507925a69e5d780ea32f2daf4a8dde69df5f7f22083aeabee9e0",
+      "blobSha": "858f9cacbaaf7e7dd811e3534339190a52fadf56",
+      "size": 8563
+    },
+    "source/skills/feynman/SKILL.md": {
+      "hash": "92fc6ed250172d664a44a6312a24ff21d1345bb59a2eca1197b97fed2d438660",
+      "blobSha": "0bfa584c7c71cb419dcd000e7baacaacb7e4b3ea",
+      "size": 2112
+    },
+    "source/skills/flutter/SKILL.md": {
+      "hash": "c68d784dc91f0ca57b342013ac160570900bde733d8c9447c8093492883a2ab2",
+      "blobSha": "c5722d086bf421c8d3eed590c6433da123330ebb",
+      "size": 2976
+    },
+    "source/skills/git-commit/SKILL.md": {
+      "hash": "2a8879579d3c496401c23a8b502e5e3d5ba3e00da5d58bafd2f179d3750e5f90",
+      "blobSha": "9484d28aa9796d13e20e3d8dda89d65aefbb7250",
+      "size": 1795
+    },
+    "source/skills/git-safety-check/SKILL.md": {
+      "hash": "24d9c60919ecbd85cf1a6e5a693de6500d4537d20851fd94228446002a5e4704",
+      "blobSha": "44c68c37cf2f1d48e08582ce5235b028036cec63",
+      "size": 1061
+    },
+    "source/skills/github-integration/SKILL.md": {
+      "hash": "7a736191502819cf7d6292f0ae6ff8647f94f4c6b91236ffcf67f259aa4800f2",
+      "blobSha": "7f0dc9b04cdb91c7d18d247810e70126fbace8a9",
+      "size": 4203
+    },
+    "source/skills/go/SKILL.md": {
+      "hash": "bb4ab4a9c510697c85eecfb6367c89f460b708c3c1332b76acc5464f0ff12c7e",
+      "blobSha": "d02aa300aa3c04b128df943202d020393baf96d9",
+      "size": 1827
+    },
+    "source/skills/idea-os/SKILL.md": {
+      "hash": "2b57055af8ef84581bf2bc827a77342e21f29698a38347b4df93af74beb9fc74",
+      "blobSha": "91ddfb331cbfd7b3b617458d38b1e1320ab63e25",
+      "size": 5372
+    },
+    "source/skills/issue-triage/SKILL.md": {
+      "hash": "34fc27b809f77f25ea49f53ea3cfad3803f853bc56e664e93480913f6ba8a1a1",
+      "blobSha": "2fc894faa8622141403e2199b602a5276191182a",
+      "size": 2481
+    },
+    "source/skills/java-spring/SKILL.md": {
+      "hash": "86403bd44b74abc4693e812457116cde7de9a9414e797555e749049801dfd58a",
+      "blobSha": "3eb84e511829922d6cc77e311729751848bc5ea0",
+      "size": 2062
+    },
+    "source/skills/json-canvas/SKILL.md": {
+      "hash": "0148eab8c6173f6ff05dc1809ba0d87d1c39ea14fbbafead9064c4e9c4aedaa5",
+      "blobSha": "806a6e662c6df26c32518bf442a783404f36f2cb",
+      "size": 13866
+    },
+    "source/skills/legal-advisor/references/export-control.md": {
+      "hash": "f3b20989330b3eed716e805803514fe898bd834c6fabc238a2a9c427ef3908b2",
+      "blobSha": "8ef8009480af7caba9e0128532ec9e6f299e1042",
+      "size": 1653
+    },
+    "source/skills/legal-advisor/references/jurisdictions/australia.md": {
+      "hash": "1f0443629b2a16c4ce74077148430508f8dda1831fcaac9de6517d8118b4f5c9",
+      "blobSha": "ce51d5a0016bbefeb6d5ed1abc191c587b83ffe5",
+      "size": 279
+    },
+    "source/skills/legal-advisor/references/jurisdictions/brazil.md": {
+      "hash": "2642a8316cc04d06bfc53318a639bcbbb551958be729f21cfdc3e8f76ea922dc",
+      "blobSha": "9b464a2a796415549eda3d59f5ad36f94b7fd160",
+      "size": 283
+    },
+    "source/skills/legal-advisor/references/jurisdictions/canada.md": {
+      "hash": "3c6c64912cf8b116fbe27d45931b3e293035344b5e6b144c7bf76f434ff6da3a",
+      "blobSha": "b19b4cca0985facec6cf86b6ffb240a6d91a13af",
+      "size": 343
+    },
+    "source/skills/legal-advisor/references/jurisdictions/china.md": {
+      "hash": "7785661fd3d1282545bbaf44d0d5fa85edbf505f4b390c72bee5d9cf9463e6b8",
+      "blobSha": "df6625c01dca97239500ea2d5a714b71490da96e",
+      "size": 349
+    },
+    "source/skills/legal-advisor/references/jurisdictions/european-union.md": {
+      "hash": "8d8af4b1e550814bede468fbc554238b12f943ca9be64f8f622344b3b468e7ab",
+      "blobSha": "7b104282330df7725c2f77b137e14f8c33b3e9a0",
+      "size": 348
+    },
+    "source/skills/legal-advisor/references/jurisdictions/france.md": {
+      "hash": "1a0d78b9da5f62008dde41435a952ea5395478c61203b89f48ed34edc181bcb4",
+      "blobSha": "cd79d9f525bd99960ae40f1cae2e0957d1c14a0b",
+      "size": 315
+    },
+    "source/skills/legal-advisor/references/jurisdictions/germany.md": {
+      "hash": "e35dcb00df02a4071158456db588e06d9f17f04f07e3d9b998cf85c83761b1a7",
+      "blobSha": "8f8e106c06fdcb20cc15378ca8e77352c5856fb6",
+      "size": 293
+    },
+    "source/skills/legal-advisor/references/jurisdictions/india.md": {
+      "hash": "0831897091c25ebd29236a6b293e4ea69c30e88ec0c8ef5bb157ae770eb320c2",
+      "blobSha": "ab3b6597dc1273e91a3e0508bf0cddcf43c6bece",
+      "size": 316
+    },
+    "source/skills/legal-advisor/references/jurisdictions/international.md": {
+      "hash": "7dde71d88f1a112204edcb9e925974456c4a1ccc142097d12922e692515495d2",
+      "blobSha": "b177bf9c3ee60961ffe81dbfb1442a0eeb2def28",
+      "size": 287
+    },
+    "source/skills/legal-advisor/references/jurisdictions/japan.md": {
+      "hash": "976704937db45942d13a6baa0bf9bbdf042f645b7e7e7d31f82dc5c87a330070",
+      "blobSha": "f274321bbf8d4e183f3963411b8d63bc21e7fc6b",
+      "size": 295
+    },
+    "source/skills/legal-advisor/references/jurisdictions/malaysia.md": {
+      "hash": "53f6d4a4cbda39941b9c5750be01044d00d2cef40696dfbc3b8ff5ac212cefce",
+      "blobSha": "1a5dbeadb99dfc37bdee2ce894fb93da8c386764",
+      "size": 509
+    },
+    "source/skills/legal-advisor/references/jurisdictions/quebec.md": {
+      "hash": "8818b71a2b5537b8ad295e7f5275d84690172eb18f02f1f90d3a35e3d880ce8b",
+      "blobSha": "0282a5fcf0e623d7384605223ffceb9efa0499d3",
+      "size": 310
+    },
+    "source/skills/legal-advisor/references/jurisdictions/saudi-arabia.md": {
+      "hash": "6927d371274aea7e0997a07781e3536eed62cea9729c2ead324c8c8e433c501a",
+      "blobSha": "4506999453e0c98c3a6a0d1a24e83c7fadf93c22",
+      "size": 339
+    },
+    "source/skills/legal-advisor/references/jurisdictions/scotland.md": {
+      "hash": "a41fbd99ae8d0b4ef806411432e6546b3dcd314668946326b528e157f87be196",
+      "blobSha": "205872cd1359cf1b0380d34e1b0367c3d57b1e48",
+      "size": 307
+    },
+    "source/skills/legal-advisor/references/jurisdictions/south-africa.md": {
+      "hash": "7fff896f0a578a206395911a072defeb975aec8d305925144fb0db5856d417b6",
+      "blobSha": "3846a8cd4c5bdd2b2b3515f592255f9cf182ea6a",
+      "size": 332
+    },
+    "source/skills/legal-advisor/references/jurisdictions/united-arab-emirates.md": {
+      "hash": "076684b390aecbd22088f11105f2d3384466278cf5e2c9e855ee8994081edc7f",
+      "blobSha": "b4bfedc4eed67959774ec214359d698329a26c5f",
+      "size": 336
+    },
+    "source/skills/legal-advisor/references/jurisdictions/united-kingdom.md": {
+      "hash": "e5657df7b8c55423820fb9a351b6cdb5dc26ad0d2b45fe6fac226b2b1d5e13d2",
+      "blobSha": "2304723bb42eecb6e6397c692cce89d74523e46a",
+      "size": 347
+    },
+    "source/skills/legal-advisor/references/jurisdictions/united-states.md": {
+      "hash": "fb75054b018cc960d190d12663c79fa8fe0a16c229788c4a4509174338b1afc4",
+      "blobSha": "003d9383b666e4d2f16077dfc4cc76b8bb1f6fa9",
+      "size": 460
+    },
+    "source/skills/legal-advisor/references/license-matrix.md": {
+      "hash": "f09863e9871b5989bd85c62256f9a942d080b6c1eb1c628f21df1585252834e5",
+      "blobSha": "f9bb99ff9c9a267ad2c02a8d94b4e360c7a56eb3",
+      "size": 9060
+    },
+    "source/skills/legal-advisor/references/privacy-checklists.md": {
+      "hash": "2643b3ad3b86fb099ce8dc15aa2f3de086786bb133539d3f15de5bd49fbb585d",
+      "blobSha": "af74a946003e43e39f75faf2da8cc5c190002560",
+      "size": 8805
+    },
+    "source/skills/legal-advisor/references/research-methodology.md": {
+      "hash": "d8558d32e12af00411f73c34cfb9d63b9be694be86993ca7e41db0c22367a55e",
+      "blobSha": "8b01352b07cc457687f5c486aa70ee6a42c52681",
+      "size": 5066
+    },
+    "source/skills/legal-advisor/SKILL.md": {
+      "hash": "9e62095af8e15800935013c7e31bb51b3b69a97648c27d789f01a498de02837c",
+      "blobSha": "25a2ede76a47b1bcc0c5d61398412f8e62152d24",
+      "size": 5104
+    },
+    "source/skills/lint-gate/SKILL.md": {
+      "hash": "14a5c15ab74d0bd8d0f85c40741958c882727f30541764d5dfdb69bd7e3ee03f",
+      "blobSha": "5fe641823f3f2929d61252672645c6b914f95fe2",
+      "size": 836
+    },
+    "source/skills/lsp-server-integration/SKILL.md": {
+      "hash": "f03b72a4eb1a258a74fc0864f57feeb9b0a57a4d9e2dbcf59cf4bb4c8e14e607",
+      "blobSha": "cb77b7bf3d244b29881728a46477d33505d07f1b",
+      "size": 1410
+    },
+    "source/skills/mcp-server-integration/SKILL.md": {
+      "hash": "adbc13a8931b4009038a466928e661d740eea3365c5453c5963d1b44c0aea5ec",
+      "blobSha": "bfdb868c44c7a23d0522b0e80e31e97dacafd3a6",
+      "size": 1451
+    },
+    "source/skills/ml-experiment/SKILL.md": {
+      "hash": "c6c0add9508b14c68ac4126ec6ae42d00a33b8f961209b256056cd3e56e31ecf",
+      "blobSha": "f938ca4a0868d68d57ef0f5d2ac62a8a5e33071e",
+      "size": 4627
+    },
+    "source/skills/moscow/SKILL.md": {
+      "hash": "19348918a9ad6d06de4881285ada703e7fffa8b4422943669e8dd1a83a6eacc5",
+      "blobSha": "0d4345a6a5183410d16cabc32a09e11440b1df2f",
+      "size": 2034
+    },
+    "source/skills/multi-language/SKILL.md": {
+      "hash": "f45f61c3c452b7958d05c887a8840f79b40792f4c586e187fb49dcf2f997c690",
+      "blobSha": "25e192b33b64f6bb3f26d163e4328ac6f07344c6",
+      "size": 1369
+    },
+    "source/skills/node-express/SKILL.md": {
+      "hash": "f57609a8df81f22633a4e846ac484e7e3a1285eb110813fdfb0af0cfd65e5a3a",
+      "blobSha": "ffdf1aac39b0f231226e5bf2eb4c6c0369495281",
+      "size": 1668
+    },
+    "source/skills/obsidian-bases/SKILL.md": {
+      "hash": "d3113293ce2881018d4a5cd324f318098fc9929f871f93e53c0097c8aeb8e42f",
+      "blobSha": "36a8dabbf7f300fdf655c5acb7236fb134e6d316",
+      "size": 16256
+    },
+    "source/skills/obsidian-markdown/SKILL.md": {
+      "hash": "460e2e0611327885e7db00746c22fa7fbfe42a59600519136c25bffd8690d6ae",
+      "blobSha": "cbbee35cd746f8a9164d1c2e9aa5b3dd28dd5c81",
+      "size": 10619
+    },
+    "source/skills/ooda/SKILL.md": {
+      "hash": "749fa8aeca79efcb37e0343b923d434fa9a64a057eb4e06b40f60a6583cdffca",
+      "blobSha": "09a477dcfc1b622de372b42715278e015e0e67ba",
+      "size": 3509
+    },
+    "source/skills/opencode-agent-authoring/SKILL.md": {
+      "hash": "93c512bc78fad6b0c0103b0b5f01c12a051e416e9d287668001d2201030dfc3b",
+      "blobSha": "5e7e4cc2fc435607ba903717d0dd2bfeded23301",
+      "size": 2302
+    },
+    "source/skills/opencode-command-authoring/SKILL.md": {
+      "hash": "05ff628aa4b6639c057300ed13fd09cc8f764a08669ae600b654872a2fd5b60a",
+      "blobSha": "1ff5579d9876d9db14f917ac529957c4de131a5b",
+      "size": 1509
+    },
+    "source/skills/opencode-configs/SKILL.md": {
+      "hash": "34f84146e288a45c188b9d26badcc882adddf5082e00a34f6938844b3728aa5f",
+      "blobSha": "eeb557ae8982280d93a05016ed9de39ae48d4db0",
+      "size": 1237
+    },
+    "source/skills/opencode-plugin-authoring/SKILL.md": {
+      "hash": "0a4f75a3ffd25e476dc98f405a7e0cdf6e5c1cfd084be38da3f975b10f206614",
+      "blobSha": "ca7d064e3ae27811ea534a98c6cd0793f789ade6",
+      "size": 1339
+    },
+    "source/skills/pdf/SKILL.md": {
+      "hash": "13fece0376c9041bb33f88ee519620e627106144d143a87d77fb52becb3a165f",
+      "blobSha": "169c960cea82bd5eb6de5adaf2cd043fbd758e11",
+      "size": 6848
+    },
+    "source/skills/plan-writing/SKILL.md": {
+      "hash": "bcdeaa02e06fa5ef4c7497984926814497220369d5773b720808d4a79eb841e8",
+      "blobSha": "44bf46a925e61badd3ff622edfacd5d39caf8049",
+      "size": 4147
+    },
+    "source/skills/ponytail/SKILL.md": {
+      "hash": "6178d9105703bad8ccb18ce9d31d13d9f4cfe32033b149ced01aaafc7c336ea2",
+      "blobSha": "c6af47ced3867800d63b5b62f596a27d67656288",
+      "size": 1686
+    },
+    "source/skills/pr-feedback/agents/openai.yaml": {
+      "hash": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "blobSha": "5b1f887a9138416870f64ba2fe21602e4a59cfa7",
+      "size": 43
+    },
+    "source/skills/pr-feedback/evals/baseline.md": {
+      "hash": "54adace09fd50faaf58ae13b8452d44e19c18ae538ee8deff201bba3077b738b",
+      "blobSha": "e1776034646def357494092a823986921ffb6cbf",
+      "size": 4940
+    },
+    "source/skills/pr-feedback/evals/evals.json": {
+      "hash": "fbcddaf4a7a040ee31b1918dc729ebdb86cf30b34101aaf30cdbcc5891fa994f",
+      "blobSha": "4fe0fa504567cf4e4c3341a992de92979b6e77d2",
+      "size": 3146
+    },
+    "source/skills/pr-feedback/evals/final.md": {
+      "hash": "0a6356d6800ef832c31190edd8acf783fa24997c6d00dad702b97398dcd90d05",
+      "blobSha": "cf1d1b2ecc7b35fcf81dd3ae620e895c7c3edeb5",
+      "size": 2409
+    },
+    "source/skills/pr-feedback/evals/README.md": {
+      "hash": "d5933b876636a00439c3e65b58b90915a321d09d59653a9017218e5fa19591cb",
+      "blobSha": "7c4709eee472cbc02de2bb33c8e534449c0b5c45",
+      "size": 1669
+    },
+    "source/skills/pr-feedback/evals/rubric.md": {
+      "hash": "498cbbcecf55ca86d9fa9ca5020c1cb814a3125fbf94db97dcf3f1afae0a2eda",
+      "blobSha": "9b43bb0a71ac6fa2a060fcf5b01ec862c1fbc8c3",
+      "size": 2069
+    },
+    "source/skills/pr-feedback/evals/test-cases.md": {
+      "hash": "b995f65cde060a9885233e6a56eb9707f157452b423b1d70ce0eb6c4cbb01ccb",
+      "blobSha": "20e5bb17c22a29742d931b0171064c1e1d9be53b",
+      "size": 1815
+    },
+    "source/skills/pr-feedback/SKILL.md": {
+      "hash": "0b24ff29acbeb54afc5e1e90e3ccd3cdcfe7fb2da6e433987ed71145eb349579",
+      "blobSha": "84499e89af7a196c0c62ae7a0ffc2aab75a4d0de",
+      "size": 7571
+    },
+    "source/skills/pr-review/SKILL.md": {
+      "hash": "60d7b6abce8de02080c30b1e22a2ad90a7562b98972787c4d926349ab6e2f03e",
+      "blobSha": "88c6bd94e9988dc71ea2ef10de72dc523060b544",
+      "size": 1792
+    },
+    "source/skills/premortem/SKILL.md": {
+      "hash": "b9e31e75e19299409d489cb18a42e287a958f34b1278d84e7572df36028e3b9e",
+      "blobSha": "8889be1fd244501f2feb16f35bfa6b64d530397e",
+      "size": 2134
+    },
+    "source/skills/project-bootstrap/SKILL.md": {
+      "hash": "b8046dad40a7c64db1b051bd309e6185627b78058801607bb3e3e281e628b078",
+      "blobSha": "bf3e67d808fc2bbb2ceb19f51c652bcca235999c",
+      "size": 3550
+    },
+    "source/skills/python/SKILL.md": {
+      "hash": "8b137ea588698baa52cb0264656f0f696ccb76461ae2602887b2b984c8d58714",
+      "blobSha": "76e9629137346f9aef7d8e5ef780894ac7cf1495",
+      "size": 2625
+    },
+    "source/skills/python-venv/SKILL.md": {
+      "hash": "37d1713cfef36a69df78b6f23ef8497bc4b53379956583ab552726908ad7ddec",
+      "blobSha": "d8c5a741350205bd07ced1edd7995de411e0377b",
+      "size": 1538
+    },
+    "source/skills/pythonic-quality/SKILL.md": {
+      "hash": "6efe6611f8d42536a94472f3c5c35bd53506489f8d664f8ee2982006e7a8895e",
+      "blobSha": "cfc2ddc457870d5b6fc83fef7149f128108ca4c1",
+      "size": 1817
+    },
+    "source/skills/react-next/SKILL.md": {
+      "hash": "0a6a628de110c7fc1d7d1c08d9e83d93c846108f6ff78d8747d029484412aca9",
+      "blobSha": "a1197d66804223c95485ba06c6033ffddf91d60a",
+      "size": 1934
+    },
+    "source/skills/receiving-code-review/SKILL.md": {
+      "hash": "1f3a3318a7f6a643315ecf454d3f746b4532ff6c8041e263441c14e6567d4179",
+      "blobSha": "b710faf59a8576da16a0ecb823de003be2964aaf",
+      "size": 6159
+    },
+    "source/skills/redteam/SKILL.md": {
+      "hash": "e6a3cc01f889e305ab9ddfc2d5139e67b3f91b63f3d35e4c844c6b96175a27fd",
+      "blobSha": "ab5acd6e2530762d3c6feefd28447ccbe54b584e",
+      "size": 2638
+    },
+    "source/skills/refactoring/SKILL.md": {
+      "hash": "349057be58872f5d3c20f085b3a5e702e2ead90c5289a5ec940d7ab9857897e4",
+      "blobSha": "c65d48ec97961fffa34b8b7514b29247d2b0a1f1",
+      "size": 6436
+    },
+    "source/skills/release-notes/agents/openai.yaml": {
+      "hash": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "blobSha": "5b1f887a9138416870f64ba2fe21602e4a59cfa7",
+      "size": 43
+    },
+    "source/skills/release-notes/assets/release-notes-template.md": {
+      "hash": "19215f8879a2cf617af985f14269ac2ea563d4420f7c0452aadf798364c313b0",
+      "blobSha": "47d85c7595b96403497a1ac15f0eb71a64b0b6ae",
+      "size": 857
+    },
+    "source/skills/release-notes/assets/session-summary-template.md": {
+      "hash": "62f1ccf000d43945059ec0c5d3ad967a69f7e1bd5f601592445f55eafe0cb927",
+      "blobSha": "aaa7aa417ea9826d5049d82d4fa3de1571ede47a",
+      "size": 639
+    },
+    "source/skills/release-notes/evals/baseline.md": {
+      "hash": "0cdb82e7fb746015af84d83f106a18b97efc4c7b79b417478eae37f72e49d99b",
+      "blobSha": "5db1d89d21a6e5c2a36435cba5a291f94e486ebc",
+      "size": 1164
+    },
+    "source/skills/release-notes/evals/evals.json": {
+      "hash": "ddc7ad26e75c1fc34cc5c61b091fc123e421ade47a5f561ec0c5f1e89a9a5c74",
+      "blobSha": "f14b50ee4268b6790d7f006ea0b2f5d086487a41",
+      "size": 3743
+    },
+    "source/skills/release-notes/evals/final.md": {
+      "hash": "2fab1e0193369b8dffef9987752aed7347868bc066bfd9540f2f5d0e64e7223b",
+      "blobSha": "7ea3f79e31c275ac666c3294b839da37c7241c40",
+      "size": 2609
+    },
+    "source/skills/release-notes/evals/README.md": {
+      "hash": "4d75804ae4e89f86fc50fb60a241e868a8984304978adacebf8bf8f4eac0fe7d",
+      "blobSha": "6908dd8682d82eccf8dfc4ef3911ead8ff667f41",
+      "size": 1644
+    },
+    "source/skills/release-notes/evals/rubric.md": {
+      "hash": "82b4e6c0425eac8d014e82fb51ba31a525d788cb9fbbcb8cbc1515deb11cfa93",
+      "blobSha": "27be2ca30e3f2c0d658747315b7d3d3ee55fde8c",
+      "size": 1854
+    },
+    "source/skills/release-notes/evals/test-cases.md": {
+      "hash": "beb7a42d2a8b140ab688ce8fb169dda3af3c751f53c368a1f33d205ac82ed205",
+      "blobSha": "40919ffb383668abd61b03e86d03450c3e18e2fc",
+      "size": 2186
+    },
+    "source/skills/release-notes/references/examples.md": {
+      "hash": "81d385d11c72ea1f3be50a5bea7acfe386545a3a0b94925130a42cabc58be3df",
+      "blobSha": "ed28aedf235adabaa94bdd209e76a5eef4d03240",
+      "size": 5846
+    },
+    "source/skills/release-notes/SKILL.md": {
+      "hash": "ca2747b73fe4c1ef79c65fdaaa337c00a85fa51e7e133c5372ab89b60097dfa2",
+      "blobSha": "b117ad52e7fbdea7754ec5a7b5670534594c613c",
+      "size": 9096
+    },
+    "source/skills/research/SKILL.md": {
+      "hash": "8b152afc03f0daae3647b8cf6a4eaf356540b0021067c235dcabdadb0c4f7d7b",
+      "blobSha": "138bd3290723a79f161f186e38e974996b152a9c",
+      "size": 2382
+    },
+    "source/skills/retro/SKILL.md": {
+      "hash": "8dcf6eb8221a7a0c05c3907bf9c3f467f112581b1829c33cdc35f68719693ae3",
+      "blobSha": "c75d9f1e74a6c2c1eb7c8a8c428c86f8589e9adc",
+      "size": 2085
+    },
+    "source/skills/rice/SKILL.md": {
+      "hash": "26f00ab98a6a55fa705a876407a428ef732ed3c3db8ddfe0a0de26a7f9668a8e",
+      "blobSha": "019b0c1f3d1892bd792949546556bf0b44b48f72",
+      "size": 2261
+    },
+    "source/skills/ruby-rails/SKILL.md": {
+      "hash": "105fce6ef3ad25c674c43afce830e2df16b8b67a68093d8d41763d67b0672dcf",
+      "blobSha": "114ab38ca86370454ce086e03db97ff7402f0bd3",
+      "size": 2851
+    },
+    "source/skills/rust/SKILL.md": {
+      "hash": "9feb1030f5c7d0981aeb779497aafea6d2ea0ca3de2edef1513654ef8b520b08",
+      "blobSha": "57c4c73c6e45b3de56aeea46d01dfde74cf47883",
+      "size": 2767
+    },
+    "source/skills/security-audit/SKILL.md": {
+      "hash": "058f26abbad772b25e2389a72aca0b4805b56d091d52f3737016ee28dd9baac5",
+      "blobSha": "bdfd41ea095be0a02a1b4a00dca74379bf42396d",
+      "size": 7732
+    },
+    "source/skills/senior-architect/SKILL.md": {
+      "hash": "017df9aeb6633879ea88ae25296b3afb604aab14eb250921a150de191a9ef43d",
+      "blobSha": "2e9d8b0e85f2e9eac44b0182af56ff8b768adef8",
+      "size": 3611
+    },
+    "source/skills/senior-data-scientist/SKILL.md": {
+      "hash": "1bc1b232a7a55d7cdbe157b9bfe9972448d869b1bca8dfd42c9a9a3cbfd7cb86",
+      "blobSha": "02286413bff1a447e3914af9c52a26a0b07f8648",
+      "size": 4966
+    },
+    "source/skills/senior-devops/SKILL.md": {
+      "hash": "76c3284316dcb521bf9850e810d5f5ae7c4d56cb595e7625e1c2052d97acf327",
+      "blobSha": "5c5b56fbeffe678951a295fd9e06473da1afc070",
+      "size": 3573
+    },
+    "source/skills/senior-fullstack/SKILL.md": {
+      "hash": "0b067e057db17f389f4fe7c5f36c48616b20b98230a4719493fe2f5bcb37c1bc",
+      "blobSha": "6366944dd59dd1c187bdd428910cfaefc904115a",
+      "size": 3577
+    },
+    "source/skills/senior-ml-engineer/SKILL.md": {
+      "hash": "0256e89f4ae437b99813b170b8a4b239464eb76330a7b68fbded5a1acc574dd8",
+      "blobSha": "a1f77cd641b236021d6f85a5988cc9ee2da8766e",
+      "size": 4915
+    },
+    "source/skills/senior-prompt-engineer/SKILL.md": {
+      "hash": "31fb730d6f9f1b591628d362c2e7548e3f0858fc54dd7f1d628472d3f50e8d21",
+      "blobSha": "72c4b2d6bb0d2b623fd448f59d7b11ac0bae68f0",
+      "size": 4909
+    },
+    "source/skills/senior-qa/SKILL.md": {
+      "hash": "25e5148b25cb472ef190f0482eba7f5145735109de72af04f7bc3287337470e3",
+      "blobSha": "3dec36e5fa9239c34fdb89ef7599da732e3361be",
+      "size": 3536
+    },
+    "source/skills/senior-security/SKILL.md": {
+      "hash": "9b83df1d5c965c51fad2453d4a6be7c39ef2caa80cd5f49505f035c6e72b4d55",
+      "blobSha": "99ca90dfc4caf98c6233896ca8e4cd5bfb3ca3ee",
+      "size": 3629
+    },
+    "source/skills/sequential-thinking/SKILL.md": {
+      "hash": "8c08f340555b7a398677ce933f63cf42288dceb74c4825a3fcc4e59949d86a37",
+      "blobSha": "8c119f27ca0c5c1ca0b2e9deed4c5d09f8e59413",
+      "size": 1908
+    },
+    "source/skills/skill-creator/LICENSE.txt": {
+      "hash": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+      "blobSha": "14fac913ccf80234b1848540089a3bbcb6e5283d",
+      "size": 1056
+    },
+    "source/skills/skill-creator/references/output-patterns.md": {
+      "hash": "bbdbbd43d6a79e1527967a9e8136383a292207df4fb099dbca63848b96163367",
+      "blobSha": "0283c1c6336a92eccd590dc1da90849152a687ef",
+      "size": 1138
+    },
+    "source/skills/skill-creator/references/workflows.md": {
+      "hash": "6632d87454e39ea6233e5b45b0ada6f0f26c97e7c2ca5955410695bf7687a0fc",
+      "blobSha": "109c252c957f01bd512b335cfbaf60d0bf1dd06e",
+      "size": 722
+    },
+    "source/skills/skill-creator/scripts/init_skill.py": {
+      "hash": "17f477affc0c92adc169f07ea694506ffe02962ccc2a18614267d468e434d3bd",
+      "blobSha": "53e5dc2cde1f4170199d82fa75efbc88e3686f9b",
+      "size": 4115
+    },
+    "source/skills/skill-creator/scripts/package_skill.py": {
+      "hash": "d05f6c379d60d1a3ae2077ac13e3f1837810d39e3b715b2f6e33bc28bbc72b24",
+      "blobSha": "9b166d411b03885d8f7461c09130cebf77694d22",
+      "size": 2282
+    },
+    "source/skills/skill-creator/scripts/quick_validate.py": {
+      "hash": "adb375b4bbce4066d2f5be55e986a494d5fc4200502835efc8908759e74bde22",
+      "blobSha": "97b5f8b00fd63a863acc10cf6f10aefee8439809",
+      "size": 1643
+    },
+    "source/skills/skill-creator/SKILL.md": {
+      "hash": "81d442bbd823857ef698dc66d96647aae929af9b53a61f40a0139a77eeae1cf2",
+      "blobSha": "285bc3c339a78fa64b9fb164abef79f9799f16dd",
+      "size": 17655
+    },
+    "source/skills/sql-migrations/SKILL.md": {
+      "hash": "5c789a5cae32d627b327dda765f7935cf902c32a9fea7f6d445a8c826474a061",
+      "blobSha": "b3bade340747ad7ff155f80b9ac2514ce4eb6644",
+      "size": 1866
+    },
+    "source/skills/staging-fix/agents/openai.yaml": {
+      "hash": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "blobSha": "5b1f887a9138416870f64ba2fe21602e4a59cfa7",
+      "size": 43
+    },
+    "source/skills/staging-fix/evals/baseline.md": {
+      "hash": "4da283330d0b31db50a0182b1c52fa57913ccb2ce143536cf3b95a07447357d8",
+      "blobSha": "64946cac25cfa032e8a7ee75d8a29480cb681a0d",
+      "size": 2913
+    },
+    "source/skills/staging-fix/evals/evals.json": {
+      "hash": "c2f384a47ee0118473e9df645f258ce7e625a9136c26aef01a0afcf10eaf057c",
+      "blobSha": "9fd4e9af8b3befc15b36319f59f90abea22d8ea4",
+      "size": 2918
+    },
+    "source/skills/staging-fix/evals/final.md": {
+      "hash": "da6bf65f7c9104418ab166baee3979c242958681f2983412bcd1dda67b747093",
+      "blobSha": "b10b2060436284b8aa5c418cc23d388fff071acb",
+      "size": 2469
+    },
+    "source/skills/staging-fix/evals/README.md": {
+      "hash": "2b74c23fd4c340f58daaad0461063b1493afa6a90d0b458c349c546d9d9edd5e",
+      "blobSha": "74eb6993dd7d588dc4422b361398ae55b7dd3d77",
+      "size": 1537
+    },
+    "source/skills/staging-fix/evals/rubric.md": {
+      "hash": "9797299504ac535bcca23ff40d280b41a8001dd11fd32065bd4d50c916e58375",
+      "blobSha": "bf83032c81b29dd5cd0b9df251e9d190eac74399",
+      "size": 2117
+    },
+    "source/skills/staging-fix/evals/test-cases.md": {
+      "hash": "3642dbbffdc20482b4bd2a8dcc15e73ae6fa0c2ad22806a759717994ab57a277",
+      "blobSha": "7e988c835c617c0daee85a0d8ca6d356ff95d2b5",
+      "size": 1869
+    },
+    "source/skills/staging-fix/SKILL.md": {
+      "hash": "ae7cdecb2efeeb0498358c0bf4cf42dc71024789435c17dc378effbf11f76730",
+      "blobSha": "a72dd76d49d0b46b9d1a5471998fb47f894e7e0c",
+      "size": 5956
+    },
+    "source/skills/subagent-driven-development/SKILL.md": {
+      "hash": "f17b6e29867fad74d41d26771f40323d12a3d7bd4130dc2d5cf2de9ded573760",
+      "blobSha": "6678b81cb07196385142eed7dfba41e05182e84f",
+      "size": 9797
+    },
+    "source/skills/swot/SKILL.md": {
+      "hash": "6adc6cce6d2601ccdbeb7d5796e1680d5da9c1a9a7179c0d16cfd33c4f3ff827",
+      "blobSha": "24f02d5cee09804e108f58c80e5b753396fed549",
+      "size": 2402
+    },
+    "source/skills/systematic-debugging/SKILL.md": {
+      "hash": "6fa389affe5c0239aa29e28315c8b9f894ada30725a213438dabbb5760ffbfd1",
+      "blobSha": "aafb9728fcff440e0b4e8e12763203201c33a850",
+      "size": 9842
+    },
+    "source/skills/task-management/router.sh": {
+      "hash": "5299a4219b8822994ab0db872138fea19d604c3c2a7a96ef15d386fddb779b8e",
+      "blobSha": "0cb788453c771745faa8a1a686c5a2aab4b30ee1",
+      "size": 2087
+    },
+    "source/skills/task-management/scripts/migrate-schema.ts": {
+      "hash": "c70ec553b2782f7846533c47b37dd1570f56ea051d3076b37cfe9b925f0025e3",
+      "blobSha": "dcb649005e50cca6054e066424f9051cd2e9dc92",
+      "size": 2075
+    },
+    "source/skills/task-management/scripts/task-cli.ts": {
+      "hash": "9d266b886b38ca27f5f0252437d198e397f1b66037b436f8ae92a8e7cde7718d",
+      "blobSha": "6e096865faec061f14ba340ce2f5c747c146930a",
+      "size": 10518
+    },
+    "source/skills/task-management/SKILL.md": {
+      "hash": "278a8328b78d842d6a2203eced48ae92d11160b79b1507274131059af8c19949",
+      "blobSha": "952a10cd574a9c8a58009ad08fd7f655d2313f77",
+      "size": 1592
+    },
+    "source/skills/tdd-loop/evals/baseline.md": {
+      "hash": "c7b5ed458261425e4f5ce8b8c47a769f9646b2523311d79e726c0b71b3e4dc25",
+      "blobSha": "f7b8182262772c5d0d3d2f06c55d702439b5a72f",
+      "size": 972
+    },
+    "source/skills/tdd-loop/evals/evals.json": {
+      "hash": "e0cf096921451a94dda20b92a48440e8f242ff0e94ce5062ecc0135adb7fe58f",
+      "blobSha": "867a85bec47f2c79f7a11284a7de4b352d2ac5a7",
+      "size": 3949
+    },
+    "source/skills/tdd-loop/evals/final.md": {
+      "hash": "ced954430d6fbeba45cde570c372bad6ba4db8cc49e8fd527683a88fa3cdb684",
+      "blobSha": "b09c9d58a7310e8a1454163d10b84499375f29d2",
+      "size": 3897
+    },
+    "source/skills/tdd-loop/evals/README.md": {
+      "hash": "40aef3799722183e23915c012d09840c54d0e96b7e9d8575b92684b50726ea7f",
+      "blobSha": "f0e0891a2fd1dc18f9664bd7281179da39e6173b",
+      "size": 1634
+    },
+    "source/skills/tdd-loop/evals/rubric.md": {
+      "hash": "64d71ee2bcc2895f7b2db1858c57c8aa61a163d92afdbdfaca295b08c2954fc6",
+      "blobSha": "f962e1b02e9009bebd2451161f2374519e5c973e",
+      "size": 1839
+    },
+    "source/skills/tdd-loop/evals/test-cases.md": {
+      "hash": "8cf7f7ea2b15d9620f7225b0b58d416dcac623be350e2b6e1767bf8e546fd17f",
+      "blobSha": "265f306d96df5f6340ebbc950953b4ce0ffe3e88",
+      "size": 2453
+    },
+    "source/skills/tdd-loop/references/summary-example.md": {
+      "hash": "c67dee77a6b89d655018ba091b5a66e226e1aa9d166c842ab46db160b52ca72d",
+      "blobSha": "fb90d6faadfcf8dc84ce8bcaa7f9cd95df046cfd",
+      "size": 1102
+    },
+    "source/skills/tdd-loop/references/test-commands.md": {
+      "hash": "df3af77fa651756da4f8d202a3172e5958b0a0d23ee26d7cef6afe0f2c88e27e",
+      "blobSha": "b1c2a88631ff162aa87b645fa58d182306b1c150",
+      "size": 1662
+    },
+    "source/skills/tdd-loop/SKILL.md": {
+      "hash": "06c09c192edc4be659acc750584fdbbe65b4ead956bcb03b3465a7c78c89c7fc",
+      "blobSha": "09337f2b4bfdc982299fac150ae7afdbc3937357",
+      "size": 8043
+    },
+    "source/skills/test-driven-development/SKILL.md": {
+      "hash": "903eacbdda77dd92c22ee4fa95d6634bdb9c14cedabe230674573a74ec944bd4",
+      "blobSha": "afc5756b9c27fee140ef9e13d9680301efdd0dd9",
+      "size": 9845
+    },
+    "source/skills/typescript/SKILL.md": {
+      "hash": "15e31e9f2487d79e6970a3619a2e608d8f7b0022a5faf24784995080b376b82b",
+      "blobSha": "ef0451a41395469e1ead6778c9c9a15167d2cab6",
+      "size": 2850
+    },
+    "source/skills/using-git-worktrees/SKILL.md": {
+      "hash": "09723118893038b04f9526a90aaf025ddbb946419b9f724c50cdf7f0c8171a66",
+      "blobSha": "76d72b80d0596ebecb3851d6bf4661761cf1a42e",
+      "size": 5462
+    },
+    "source/skills/ux-responsive/SKILL.md": {
+      "hash": "a2445d8bf2a74d3374b1930215501ce33f3ef8340c36b45c47b9f3963166e010",
+      "blobSha": "0bf712b1d39c9d3ecb6d10dda7b5267613d76c0a",
+      "size": 2247
+    },
+    "source/skills/verification-before-completion/SKILL.md": {
+      "hash": "6095502030fd6c02e2e7d005e031edc731a125848718895322f373d44ae1a797",
+      "blobSha": "4f8e1d9e04e03ccb3fb1c02b8c1e9ebe091d7bd6",
+      "size": 4054
+    },
+    "source/skills/wiki-researcher/SKILL.md": {
+      "hash": "22cb57830831426964ec74fc074d9127caf42a092fb725f2b9d6c9dec2f2cf10",
+      "blobSha": "f488dda656af9f08814b1340300cd47fb54efb3a",
+      "size": 3417
+    },
+    "source/skills/writing-plans/SKILL.md": {
+      "hash": "432c916650bc3a719d7cc9ca35a7182ea1ec5e308c47d3e91b74f61fc9e2d337",
+      "blobSha": "55fa056a52b169b9e835f56776bc29eb5513786e",
+      "size": 3252
+    },
+    "source/skills/xlsx/SKILL.md": {
+      "hash": "9786c47b99e597d428536867569d398c784bc1cad80a4469a77aa5024f0c3fc8",
+      "blobSha": "44de24354d90390cf4dcba35f51a3c0f9730e7f2",
+      "size": 10224
+    },
+    "source/VERSION": {
+      "hash": "92521fc3cbd964bdc9f584a991b89fddaa5754ed1cc96d6d42445338669c1305",
+      "blobSha": "afaf360d37fb71bcfa8cc082882f910ac2628bda",
+      "size": 5
+    },
+    "scripts/build-config.mjs": {
+      "hash": "4f36ee2fec291afaaa8ce3d923c0d1a6748bf939cf233f1657f27f10a74be94d",
+      "blobSha": "bb0f99492d65fc50666d95ff12024c1190497a29",
+      "size": 15080
+    },
+    "scripts/check.mjs": {
+      "hash": "c0b0c3b75ad594f9bcb993e5e3110784298a0d4630ed0aabe9f495a3183f891e",
+      "blobSha": "a4a4d300d0ea927a0ebef4d4255e5477e2c4de71",
+      "size": 1377
+    },
+    "scripts/doctor.mjs": {
+      "hash": "044a189cd0f888a5a8793fd4afa2e3a5f88c81c8fdb10849d9c4d100146505ee",
+      "blobSha": "21d84c62a4e34c9ad38750f7a51858aa2c14b11d",
+      "size": 4237
+    },
+    "scripts/generate-manifest.mjs": {
+      "hash": "60192886c5e35eb7f4a0c51df9f3ca8a581d772bbedd7a8c957a0f544a207e68",
+      "blobSha": "58ded3aeb4ca573f86535a826fb6387b5f1928cc",
+      "size": 4840
+    },
+    "scripts/github-mcp-wrapper.mjs": {
+      "hash": "9b939a20be3d0372983cf0ae7bd805a7d91fbbac6a93ae41de71fb310e2f279b",
+      "blobSha": "437fba5e362be70425c5f3602bbc327d5a84b5b5",
+      "size": 2722
+    },
+    "scripts/github-token-rotator.cjs": {
+      "hash": "68ac0777d6fe05202e88b195400b49ad4fbedaffd52dc018501306fca265bfad",
+      "blobSha": "64fbb4751d6892d97e1d81e429708d1bfe7e327a",
+      "size": 4427
+    },
+    "scripts/install.sh": {
+      "hash": "cab0ac8c335d8335dcdb779f2c4af8a8df01cce26efc00a7a6b1623a1a49a483",
+      "blobSha": "dbd028a137253c713fd45404903a4e843f006f82",
+      "size": 3482
+    },
+    "scripts/opencode-wrapper.sh": {
+      "hash": "5b27af40d19fae59f8c1193bea544d34e37d9a7480f0139e035c1b71aee3aee8",
+      "blobSha": "89291084669702a9e7335bc05c8c8a8865f8fed5",
+      "size": 3637
+    },
+    "scripts/providers.mjs": {
+      "hash": "388104b60b7ac604af71b5d63f879de8c6422b4d714ec423ab88e4d7f8248454",
+      "blobSha": "6b5b4269ce3eabb393d0f81ca88eb2e37ad19537",
+      "size": 6992
+    },
+    "scripts/proxy-bridge.mjs": {
+      "hash": "6573af463d15abff876ef4f92860174eae6382ea6b76516d60cd522445c7fd5e",
+      "blobSha": "6a0a0104c71a8b89fde1c42ede284d3dc648bffb",
+      "size": 7767
+    },
+    "scripts/run-install-test.mjs": {
+      "hash": "f09ab0db143de40233c50998c4f4e9b9ae2953917d6c5ee4429e701d8e55e420",
+      "blobSha": "29d969d806a7cd3b23954964c8f67bc04446549b",
+      "size": 526
+    },
+    "scripts/sync-all-providers.sh": {
+      "hash": "403dc85cb5486c995f40294e52215f5c10ebcaadb1f84010b7a3353eceb9ae60",
+      "blobSha": "d38647856904db2920cc5eb42c09bce4c538f16f",
+      "size": 2936
+    },
+    "scripts/sync-core.mjs": {
+      "hash": "8bc423e7ca547badad451ea18be36089ba760194db47626db47d07ab1be5dd31",
+      "blobSha": "6fc34047cca8602862451f5948af9f3656245f36",
+      "size": 16700
+    },
+    "scripts/sync-local-models.mjs": {
+      "hash": "ccfb1b1c9ccc82f2c8b381b997853b2cd95f2e68b6b35b6d4dfa425f5cbc5956",
+      "blobSha": "bf4e989649678e8489a47a81e9cb19ca120c1756",
+      "size": 218
+    },
+    "scripts/sync-on-launch.mjs": {
+      "hash": "b3faa44855088e1c123885cf60bbc10913a50edcea5887e13d530602b2d81191",
+      "blobSha": "49792b6fadc20a90f23787dffb9712700f7ee925",
+      "size": 8849
+    },
+    "scripts/sync-on-launch.ps1": {
+      "hash": "91b9d0ea82605d2ca9793dfae96891a08f6489b3b525f0f37a98a0e1e113dcbe",
+      "blobSha": "3a1b35ee17ce455f1f32c97216608fbba118ac14",
+      "size": 1008
+    },
+    "scripts/sync-provider.mjs": {
+      "hash": "5aefb48d770963afb50bf9d083da8c7f06801f050e27b13ecf0058417330e951",
+      "blobSha": "0956e0e18782c92d52c6c6492751da417a5f4c7e",
+      "size": 2640
+    },
+    "scripts/validate-config-v2.mjs": {
+      "hash": "a0a691bf35090098766dbc8caab825c6c6a0c990f96d538afd6fb5f9d018cb39",
+      "blobSha": "dbe47a998d716f93e296699468d7b1be38628271",
+      "size": 13306
+    },
+    "scripts/validate-deep.mjs": {
+      "hash": "c7a81d6e0fe9b3b839cfdc177b42c3e4da71edf852198d28f2b766198e8aed65",
+      "blobSha": "87c49074f7a7d0426a79a393821ae6c3ef1b77ef",
+      "size": 12776
+    },
+    "scripts/validate-skills.mjs": {
+      "hash": "5990cc7901de2dab09dcb582a45cd2d1c3b6c99bf4e950802eae7c45a80bcaed",
+      "blobSha": "6453cf868720700ffc8bdae175ed32a0b70a9bfa",
+      "size": 1693
+    },
+    "scripts/verify-credentials.mjs": {
+      "hash": "2072d6d523d62dcc5c04e1a4928beb003df26e08be4f1234f3ca088a3b468289",
+      "blobSha": "c78fef97b413fa8a25fdfa07c26ab65286689c65",
+      "size": 5090
+    },
+    "setup.bat": {
+      "hash": "9059eaf645b9d008202b261d2e5b89df3050a8fa834c5380783a2de3d7f00216",
+      "blobSha": "b7ba1780e49efb92806a9db5ccc89682230cc461",
+      "size": 14980
+    },
+    "setup.sh": {
+      "hash": "7cd87a68b0e2c59bced8acf27d7f581829c2afa290961c8c9ba87d304d7100cd",
+      "blobSha": "907047dcce52efc1b2d36d481ca4b0f67eab70ec",
+      "size": 14058
+    }
+  }
+}

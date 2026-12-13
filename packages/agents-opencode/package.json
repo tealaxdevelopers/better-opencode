@@ -1,0 +1,45 @@
+{
+  "name": "better-opencode-agents-opencode",
+  "version": "1.0.0",
+  "description": "Agent pack plugin for Better OpenCode - 13 agents, 106 skills, 19 commands",
+  "type": "module",
+  "main": "index.ts",
+  "types": "index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit index.ts"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "agents",
+    "skills"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tealaxdevelopers/better-opencode.git",
+    "directory": "packages/agents-opencode"
+  },
+  "homepage": "https://github.com/tealaxdevelopers/better-opencode#readme",
+  "bugs": {
+    "url": "https://github.com/tealaxdevelopers/better-opencode/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}

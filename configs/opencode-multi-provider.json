@@ -1,0 +1,31 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "update": "notify",
+  "share": "manual",
+  "providers": {
+    "lmstudio": {
+      "name": "LM Studio (local)",
+      "package": "aisdk:@ai-sdk/openai-compatible",
+      "settings": { "baseURL": "http://127.0.0.1:1234/v1" },
+      "models": {}
+    },
+    "ollama": {
+      "name": "Ollama (local)",
+      "package": "aisdk:@ai-sdk/openai-compatible",
+      "settings": { "baseURL": "http://127.0.0.1:11434/v1" },
+      "models": {}
+    },
+    "vllm": {
+      "name": "vLLM (local)",
+      "package": "aisdk:@ai-sdk/openai-compatible",
+      "settings": { "baseURL": "http://127.0.0.1:8000/v1" },
+      "models": {}
+    },
+    "llamacpp": {
+      "name": "llama.cpp (local)",
+      "package": "aisdk:@ai-sdk/openai-compatible",
+      "settings": { "baseURL": "http://127.0.0.1:8080/v1" },
+      "models": {}
+    }
+  }
+}

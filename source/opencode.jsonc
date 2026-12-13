@@ -1,0 +1,119 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "update": "notify",
+  "default_agent": "build",
+  "share": "disabled",
+
+  "model": "anthropic/claude-sonnet-4-20250514",
+
+  "agents": {
+    "title": {
+      "model": "anthropic/claude-3-5-haiku-20241022"
+    }
+  },
+
+  "instructions": [
+    "{{TARGET_DIR}}/rules.md"
+  ],
+
+  "plugins": [
+    "better-opencode-agents-opencode",
+    "better-opencode-opencode-continue",
+    "better-opencode-openai-system-merge",
+    "better-opencode-update-checker"
+  ],
+
+  "permissions": [
+    { "action": "read", "resource": "*", "effect": "allow" },
+    { "action": "edit", "resource": "*", "effect": "allow" },
+    { "action": "glob", "resource": "*", "effect": "allow" },
+    { "action": "grep", "resource": "*", "effect": "allow" },
+    { "action": "list", "resource": "*", "effect": "allow" },
+    { "action": "shell", "resource": "*", "effect": "ask" },
+    { "action": "subagent", "resource": "*", "effect": "allow" },
+    { "action": "todowrite", "resource": "*", "effect": "allow" },
+    { "action": "question", "resource": "*", "effect": "allow" },
+    { "action": "webfetch", "resource": "*", "effect": "allow" },
+    { "action": "websearch", "resource": "*", "effect": "allow" },
+    { "action": "skill", "resource": "*", "effect": "allow" },
+    { "action": "lsp", "resource": "*", "effect": "allow" },
+    { "action": "external_directory", "resource": "*", "effect": "ask" },
+    { "action": "doom_loop", "resource": "*", "effect": "ask" }
+  ],
+
+  "compaction": {
+    "auto": true,
+    "keep": {
+      "tokens": 6400
+    }
+  },
+
+  "watcher": {
+    "ignore": [
+      "node_modules/**",
+      ".git/**",
+      "dist/**",
+      "build/**",
+      "__pycache__/**",
+      "*.pyc",
+      ".next/**",
+      "target/**"
+    ]
+  },
+
+  "lsp": true,
+
+  "mcp": {
+    "servers": {
+      "fetch": {
+        "type": "local",
+        "command": ["npx", "-y", "fetch-mcp"],
+        "disabled": false
+      },
+      "sequential-thinking": {
+        "type": "local",
+        "command": ["npx", "-y", "@modelcontextprotocol/server-sequential-thinking@2026.7.4"],
+        "disabled": false
+      },
+      "memory": {
+        "type": "local",
+        "command": ["npx", "-y", "@modelcontextprotocol/server-memory@2026.1.26"],
+        "disabled": false
+      },
+      "time": {
+        "type": "local",
+        "command": ["npx", "-y", "time-mcp"],
+        "disabled": false
+      },
+      "grep-web": {
+        "type": "local",
+        "command": ["npx", "-y", "grep-mcp"],
+        "disabled": false
+      },
+      "github": {
+        "type": "local",
+        "command": ["npx", "-y", "@modelcontextprotocol/server-github@2025.4.8"],
+        "disabled": true,
+        "environment": {
+          "GITHUB_PERSONAL_ACCESS_TOKEN": "{env:GITHUB_API_KEY}"
+        }
+      },
+      "filesystem": {
+        "type": "local",
+        "command": ["npx", "-y", "@modelcontextprotocol/server-filesystem@2026.7.10"],
+        "disabled": true
+      },
+      "brave-search": {
+        "type": "local",
+        "command": ["npx", "-y", "@modelcontextprotocol/server-brave-search@0.6.2"],
+        "disabled": true,
+        "environment": {
+          "BRAVE_API_KEY": "{env:BRAVE_API_KEY}"
+        }
+      }
+    }
+  },
+
+  "providers": {}
+}

@@ -1,0 +1,25 @@
+{
+  "name": "better-opencode",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Secure, current OpenCode setup for local, LAN and OpenAI-compatible model servers.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "npm run test:node && npm run test:install && npm run test:smoke",
+    "test:node": "node --test tests/*.test.mjs",
+    "test:install": "node scripts/run-install-test.mjs",
+    "test:smoke": "node --test tests/smoke-*.test.mjs",
+    "validate": "npm run check && npm test",
+    "validate:skills": "node scripts/validate-skills.mjs",
+    "validate:deep": "node scripts/validate-deep.mjs",
+    "build:plugins": "tsc --noEmit",
+    "clean:plugins": "rimraf packages/*/dist source/plugins/dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

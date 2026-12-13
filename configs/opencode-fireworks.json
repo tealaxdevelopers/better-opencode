@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "update": "notify",
+  "share": "manual",
+  "providers": {
+    "fireworks-compatible": {
+      "name": "Fireworks AI (custom endpoint)",
+      "env": ["FIREWORKS_API_KEY"],
+      "package": "aisdk:@ai-sdk/openai-compatible",
+      "settings": {
+        "baseURL": "https://api.fireworks.ai/inference/v1",
+        "apiKey": "{env:FIREWORKS_API_KEY}"
+      },
+      "models": {}
+    }
+  }
+}

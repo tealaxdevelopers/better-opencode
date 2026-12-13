@@ -1,0 +1,46 @@
+{
+  "name": "better-opencode-update-checker",
+  "version": "1.0.0",
+  "description": "Auto-update plugin for Better OpenCode - checks GitHub for new releases",
+  "type": "module",
+  "main": "index.ts",
+  "types": "index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit index.ts"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "update",
+    "auto-update",
+    "github"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tealaxdevelopers/better-opencode.git",
+    "directory": "packages/update-checker"
+  },
+  "homepage": "https://github.com/tealaxdevelopers/better-opencode#readme",
+  "bugs": {
+    "url": "https://github.com/tealaxdevelopers/better-opencode/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
