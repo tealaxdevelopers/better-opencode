@@ -65,6 +65,8 @@
   "lsp": true,
 
   "mcp": {
+    // npx-hosted servers need more than the 5s default on cold start.
+    "timeout": { "startup": 30000 },
     "servers": {
       "fetch": {
         "type": "local",
