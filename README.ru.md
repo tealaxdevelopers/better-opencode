@@ -49,6 +49,11 @@ chmod +x setup.sh scripts/*.sh
 | **openai-system-merge** | Исправление ошибки множественных system-сообщений для строгих OpenAI-совместимых серверов |
 | **update-checker** | Проверка новых релизов на GitHub при запуске |
 
+[![agents-opencode](https://img.shields.io/npm/v/better-opencode-agents-opencode?style=flat-square&label=agents-opencode)](https://www.npmjs.com/package/better-opencode-agents-opencode)
+[![auto-continue](https://img.shields.io/npm/v/better-opencode-opencode-continue?style=flat-square&label=auto-continue)](https://www.npmjs.com/package/better-opencode-opencode-continue)
+[![openai-system-merge](https://img.shields.io/npm/v/better-opencode-openai-system-merge?style=flat-square&label=openai-system-merge)](https://www.npmjs.com/package/better-opencode-openai-system-merge)
+[![update-checker](https://img.shields.io/npm/v/better-opencode-update-checker?style=flat-square&label=update-checker)](https://www.npmjs.com/package/better-opencode-update-checker)
+
 Настройка auto-continue (`<проект>/.opencode/auto-continue.json`):
 
 ```jsonc
@@ -66,10 +71,11 @@ chmod +x setup.sh scripts/*.sh
 
 | Сервер | Описание | Статус |
 |--------|----------|--------|
-| **fetch** | Получение содержимого по URL | ✅ Активен |
+| **fetch** | Получение содержимого по URL (`fetch-mcp`) | ✅ Активен |
 | **memory** | Постоянная память (граф знаний) | ✅ Активен |
 | **sequential-thinking** | Пошаговые рассуждения | ✅ Активен |
-| **time** | Запросы даты/времени | ✅ Активен |
+| **time** | Запросы даты/времени (`time-mcp`) | ✅ Активен |
+| **grep-web** | Поиск кода на GitHub через grep.app | ✅ Активен |
 | **github** | Интеграция с GitHub API | 🔑 Активен при наличии ключа |
 | **brave-search** | Веб-поиск | 🔑 Активен при наличии ключа |
 | *filesystem* | Доступ к файловой системе | ⛔ По умолчанию выключен |

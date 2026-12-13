@@ -49,6 +49,11 @@ chmod +x setup.sh scripts/*.sh
 | **openai-system-merge** | Fixes multi-system-message error for strict OpenAI-compatible providers |
 | **update-checker** | Checks GitHub for new releases on startup |
 
+[![agents-opencode](https://img.shields.io/npm/v/better-opencode-agents-opencode?style=flat-square&label=agents-opencode)](https://www.npmjs.com/package/better-opencode-agents-opencode)
+[![auto-continue](https://img.shields.io/npm/v/better-opencode-opencode-continue?style=flat-square&label=auto-continue)](https://www.npmjs.com/package/better-opencode-opencode-continue)
+[![openai-system-merge](https://img.shields.io/npm/v/better-opencode-openai-system-merge?style=flat-square&label=openai-system-merge)](https://www.npmjs.com/package/better-opencode-openai-system-merge)
+[![update-checker](https://img.shields.io/npm/v/better-opencode-update-checker?style=flat-square&label=update-checker)](https://www.npmjs.com/package/better-opencode-update-checker)
+
 Auto-continue config (`<project>/.opencode/auto-continue.json`):
 
 ```jsonc
@@ -66,10 +71,11 @@ Auto-continue config (`<project>/.opencode/auto-continue.json`):
 
 | Server | Description | Status |
 |--------|-------------|--------|
-| **fetch** | Fetch content from URLs | ✅ Active |
+| **fetch** | Fetch content from URLs (`fetch-mcp`) | ✅ Active |
 | **memory** | Persistent memory (knowledge graph) | ✅ Active |
 | **sequential-thinking** | Step-by-step reasoning | ✅ Active |
-| **time** | Date/time queries | ✅ Active |
+| **time** | Date/time queries (`time-mcp`) | ✅ Active |
+| **grep-web** | GitHub code search via grep.app | ✅ Active |
 | **github** | GitHub API integration | 🔑 Active if key provided |
 | **brave-search** | Web search | 🔑 Active if key provided |
 | *filesystem* | Filesystem access | ⛔ Off by default |

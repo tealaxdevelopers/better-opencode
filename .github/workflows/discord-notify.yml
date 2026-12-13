@@ -21,6 +21,10 @@ jobs:
         env:
           WEBHOOK: ${{ secrets.DISCORD_WEBHOOK || vars.DISCORD_WEBHOOK }}
         run: |
+          if [ -z "$WEBHOOK" ]; then
+            echo "DISCORD_WEBHOOK is not configured - skipping notification"
+            exit 0
+          fi
           node -e '
           const https = require("https");
           const evName = process.env.GITHUB_EVENT_NAME;

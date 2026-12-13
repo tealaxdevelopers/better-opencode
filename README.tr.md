@@ -49,6 +49,11 @@ chmod +x setup.sh scripts/*.sh
 | **openai-system-merge** | Katı OpenAI-uyumlu sunucularda çoklu system message hatasını düzeltir |
 | **update-checker** | Başlangıçta GitHub'dan yeni sürüm kontrol eder |
 
+[![agents-opencode](https://img.shields.io/npm/v/better-opencode-agents-opencode?style=flat-square&label=agents-opencode)](https://www.npmjs.com/package/better-opencode-agents-opencode)
+[![auto-continue](https://img.shields.io/npm/v/better-opencode-opencode-continue?style=flat-square&label=auto-continue)](https://www.npmjs.com/package/better-opencode-opencode-continue)
+[![openai-system-merge](https://img.shields.io/npm/v/better-opencode-openai-system-merge?style=flat-square&label=openai-system-merge)](https://www.npmjs.com/package/better-opencode-openai-system-merge)
+[![update-checker](https://img.shields.io/npm/v/better-opencode-update-checker?style=flat-square&label=update-checker)](https://www.npmjs.com/package/better-opencode-update-checker)
+
 Auto-continue ayarları (`<proje>/.opencode/auto-continue.json`):
 
 ```jsonc
@@ -66,10 +71,11 @@ Auto-continue ayarları (`<proje>/.opencode/auto-continue.json`):
 
 | Server | Açıklama | Durum |
 |--------|----------|-------|
-| **fetch** | URL'den içerik çekme | ✅ Aktif |
+| **fetch** | URL'den içerik çekme (`fetch-mcp`) | ✅ Aktif |
 | **memory** | Kalıcı bellek (knowledge graph) | ✅ Aktif |
 | **sequential-thinking** | Adım adım düşünme | ✅ Aktif |
-| **time** | Tarih/saat sorgulama | ✅ Aktif |
+| **time** | Tarih/saat sorgulama (`time-mcp`) | ✅ Aktif |
+| **grep-web** | grep.app üzerinden GitHub kod araması | ✅ Aktif |
 | **github** | GitHub API entegrasyonu | 🔑 Key verildiyse aktif |
 | **brave-search** | Web arama | 🔑 Key verildiyse aktif |
 | *filesystem* | Dosya sistemi erişimi | ⛔ Varsayılan kapalı |
