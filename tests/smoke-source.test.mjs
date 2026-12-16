@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SOURCE_DIR = path.join(__dirname, "..", "source");
 
-// ── Helpers ──
+// â”€â”€ Helpers â”€â”€
 
 async function exists(filePath) {
   try {
@@ -58,7 +58,7 @@ async function listSubdirs(dir) {
   }
 }
 
-// ── Agent Smoke Tests ──
+// â”€â”€ Agent Smoke Tests â”€â”€
 
 const AGENTS_DIR = path.join(SOURCE_DIR, "agents");
 
@@ -133,7 +133,7 @@ test("agents: no agent file is empty", async () => {
   }
 });
 
-// ── Skill Smoke Tests ──
+// â”€â”€ Skill Smoke Tests â”€â”€
 
 const SKILLS_DIR = path.join(SOURCE_DIR, "skills");
 
@@ -231,7 +231,7 @@ test("skills: no duplicate skill names", async () => {
   assert.deepEqual(dupes, [], `Duplicate skill names: ${[...new Set(dupes)].join(", ")}`);
 });
 
-// ── Command Smoke Tests ──
+// â”€â”€ Command Smoke Tests â”€â”€
 
 const COMMANDS_DIR = path.join(SOURCE_DIR, "commands");
 
@@ -268,7 +268,7 @@ test("commands: all have content beyond frontmatter", async () => {
   assert.deepEqual(empty, [], `Commands with no content: ${empty.join(", ")}`);
 });
 
-// ── Instruction Smoke Tests ──
+// â”€â”€ Instruction Smoke Tests â”€â”€
 
 const INSTRUCTIONS_DIR = path.join(SOURCE_DIR, "instructions");
 
@@ -293,7 +293,7 @@ test("instructions: all files have content", async () => {
   assert.deepEqual(empty, [], `Empty instruction files: ${empty.join(", ")}`);
 });
 
-// ── Plugin Smoke Tests ──
+// â”€â”€ Plugin Smoke Tests â”€â”€
 
 const PLUGINS_DIR = path.join(SOURCE_DIR, "plugins");
 
@@ -332,7 +332,7 @@ test("plugins: all have PACKAGE_VERSION constant", async () => {
   }
 });
 
-// ── Package Smoke Tests ──
+// â”€â”€ Package Smoke Tests â”€â”€
 
 const PACKAGES_DIR = path.join(__dirname, "..", "packages");
 
@@ -382,17 +382,17 @@ test("packages: all package.json have matching name prefix", async () => {
   }
 });
 
-test("packages: all package.json have version 1.0.0", async () => {
+test("packages: all package.json have version 1.2.0", async () => {
   const dirs = await listSubdirs(PACKAGES_DIR);
   for (const dir of dirs) {
     let raw = await fs.readFile(path.join(PACKAGES_DIR, dir, "package.json"), "utf-8");
     if (raw.charCodeAt(0) === 0xFEFF) raw = raw.slice(1);
     const pkg = JSON.parse(raw);
-    assert.equal(pkg.version, "1.0.0", `${dir}: version is '${pkg.version}'`);
+    assert.equal(pkg.version, "1.2.0", `${dir}: version is '${pkg.version}'`);
   }
 });
 
-// ── Source File Integrity ──
+// â”€â”€ Source File Integrity â”€â”€
 
 test("source: VERSION file exists and has content", async () => {
   const versionPath = path.join(SOURCE_DIR, "VERSION");

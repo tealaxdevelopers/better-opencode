@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "generated": "2026-12-16T10:46:29.795Z",
+  "version": "1.2.0",
+  "generated": "2026-12-16T11:09:05.317Z",
   "fileCount": 292,
   "files": {
     "source/.agents-opencode-manifest.json": {
@@ -300,7 +300,7 @@
     },
     "source/opencode.jsonc": {
       "hash": "f3cc8820f5e4a45fa0bf33c4ce87327c0038f8fb4323b8d15e34460334a23322",
-      "blobSha": "28f94eb74cea2582d1c893f0f1ea876aa759a4aa",
+      "blobSha": "cc05aa0eda03876cc4e9415b661b957fe2505f9a",
       "size": 3653
     },
     "source/plugins/anti-killswitch.ts": {
@@ -1344,7 +1344,7 @@
       "size": 10224
     },
     "source/VERSION": {
-      "hash": "92521fc3cbd964bdc9f584a991b89fddaa5754ed1cc96d6d42445338669c1305",
+      "hash": "9f77034b1eb57d24f21ac7deb65c9cc99f63b72775e311f1f280ab2b6c2e06a2",
       "blobSha": "afaf360d37fb71bcfa8cc082882f910ac2628bda",
       "size": 5
     },

@@ -1,6 +1,6 @@
 {
   "name": "better-opencode-agents-opencode",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Agent pack plugin for Better OpenCode - 13 agents, 106 skills, 19 commands",
   "type": "module",
   "main": "index.ts",

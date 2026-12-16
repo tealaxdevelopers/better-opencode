@@ -1,6 +1,6 @@
 {
   "name": "better-opencode",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "description": "Secure, current OpenCode setup for local, LAN and OpenAI-compatible model servers.",
