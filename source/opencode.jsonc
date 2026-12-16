@@ -65,8 +65,8 @@
   "lsp": true,
 
   "mcp": {
-    // npx-hosted servers need more than the 5s default on cold start.
-    "timeout": { "startup": 30000 },
+    // npx-hosted servers need more than the default on cold start.
+    "timeout": { "startup": 60000, "catalog": 60000 },
     "servers": {
       "fetch": {
         "type": "local",
@@ -91,6 +91,16 @@
       "grep-web": {
         "type": "local",
         "command": ["npx", "-y", "grep-mcp"],
+        "disabled": false
+      },
+      "context7": {
+        "type": "local",
+        "command": ["npx", "-y", "@upstash/context7-mcp"],
+        "disabled": false
+      },
+      "playwright": {
+        "type": "local",
+        "command": ["npx", "-y", "@playwright/mcp@latest"],
         "disabled": false
       },
       "github": {
